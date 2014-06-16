@@ -1,4 +1,5 @@
 # Introduction
+* [[Introduction]]
 * [[About]] - What is CheckM?
 * [[Citing]] - How can I cite CheckM?
 * [[Contact Information]] - Who should I contact?

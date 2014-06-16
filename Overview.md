@@ -1,9 +1,9 @@
 CheckM is executed from the command line and consists of a series of commands in order to support a number of different analyses and workflows. These commands are organized into several related groups:
 
-  _Lineage-specific marker set:_
-    tree		→ Place bins in the reference genome tree
-    tree_qa      	→ Assess phylogenetic markers found in each bin
-    lineage_set  	→ Infer lineage-specific marker sets for each bin
+_Lineage-specific marker set:_
+* tree		→ Place bins in the reference genome tree
+* tree_qa      	→ Assess phylogenetic markers found in each bin
+* lineage_set  	→ Infer lineage-specific marker sets for each bin
 
   Taxonomic-specific marker set:
     taxon_list   	→  List available taxonomic-specific marker sets

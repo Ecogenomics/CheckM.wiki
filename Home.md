@@ -16,7 +16,7 @@
 * [Example Usage](https://github.com/Ecogenomics/CheckM/wiki/Quick-Start#Example-Usage) - How do I run CheckM?
 
 # Command Line Overview
-* [[Overview]] - overview of CheckM features
+* [[Overview]] - list of all CheckM features
 
 # Workflows
 * [[Workflows]]

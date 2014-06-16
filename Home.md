@@ -1,11 +1,15 @@
 # Introduction
 
-* [[Why use FFI]] - Some good reasons to start playing with Ruby-FFI
-* [[Core Concepts]] - Fundamental high-level FFI concepts
+* [[About CheckM]] - What is CheckM?
+* [[Contact Information]] - Who can I contact
 * [[Basic usage]] - Basic usage concept examples underlying Ruby-FFI
-* [[Examples]] - Real-world(ish) examples
+* [[Issues]] - Real-world(ish) examples
 * [[Windows Examples]] - Real-world(ish) examples using the Windows API
 * [[Presentations]] - Talks and Presentations about FFI and related projects
+
+# Issues
+* [[Report Bug]] - How can I report a bug?
+* [[Known Issues]] - A list of known issues
 
 # Installation
 

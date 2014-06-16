@@ -27,12 +27,12 @@ _Reference distribution plots_
 * dist_plot: create image with GC, CD, and TD distribution plots together
 
 _General plots_
-nx_plot: create Nx-plots
-len_plot: cumulative sequence length plot
-len_hist: sequence length histogram
-marker_plot: plot position of marker genes on sequences
-par_plot: parallel coordinate plot of GC and coverage
-gc_bias_plot: plot bin coverage as a function of GC
+* nx_plot: create Nx-plots
+* len_plot: cumulative sequence length plot
+* len_hist: sequence length histogram
+* marker_plot: plot position of marker genes on sequences
+* par_plot: parallel coordinate plot of GC and coverage
+* gc_bias_plot: plot bin coverage as a function of GC
 
 _Sequence subspace plots_
 * cov_pca: PCA plot of coverage profiles
@@ -40,7 +40,7 @@ _Sequence subspace plots_
 
 _Bin exploration and modification:_
 * merge: identify bins with complementary sets of marker genes
-* outliers: identify outlier in bins relative to reference distributions
+* outliers: identify outliers in bins relative to reference distributions
 * modify: modify sequences in a bin
 * unique: ensure no sequences are assigned to multiple bins
 

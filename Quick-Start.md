@@ -6,6 +6,6 @@ CheckM works on a directory of genome bins in FASTA format. By default, CheckM a
 
 ## Example Usage
 
-Assume you have genome bins in the directory `/home/donovan/my_project/bins` with `fa` as an extension and want to store the CheckM results in `/home/donovan/my_project/checkm`, simply run:
+Assume you have genome bins in the directory `/home/donovan/my_project/bins` with `fa` as a the file extension and want to store the CheckM results in `/home/donovan/my_project/checkm`, run:
 
 `> checkm lineage_wf -x fa /home/donovan/my_project/bins /home/donovan/my_project/checkm`

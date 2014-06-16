@@ -53,6 +53,4 @@ _Utility functions_
 * ssu_finder: identify SSU (16S/18S) rRNAs in sequences
 * bin_compare: compare two sets of bins (e.g., from alternative binning methods)
 
-For more information on any of these commands type:
-
-`> checkm COMMAND –h`
+For more information on any of these commands type: `> checkm COMMAND –h`

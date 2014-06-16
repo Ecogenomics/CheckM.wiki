@@ -34,11 +34,10 @@
 * [modify](https://github.com/Ecogenomics/CheckM/wiki/Bin-Exploration-and-Modification#modify) - modify sequences in a bin
 
 # Utility Commands
-[[Utility Commands]]
-* [unbinned]: identify unbinned sequences
-* [coverage]: calculate coverage of sequences
-* [tetra]: calculate tetranucleotide signature of sequences
-* [profile]: calculate percentage of reads mapped to each bin
-* [join_tables]: join tab-separated value tables containing bin information
-* [ssu_finder]: identify SSU (16S/18S) rRNAs in sequences
-* [bin_compare]: compare two sets of bins (e.g., from alternative binning methods)
+* [unbinned](https://github.com/Ecogenomics/CheckM/wiki/Utility-Commands#unbinned) - identify unbinned sequences
+* [coverage](https://github.com/Ecogenomics/CheckM/wiki/Utility-Commands#coverage) - calculate coverage of sequences
+* [tetra](https://github.com/Ecogenomics/CheckM/wiki/Utility-Commands#tetra) - calculate tetranucleotide signature of sequences
+* [profile](https://github.com/Ecogenomics/CheckM/wiki/Utility-Commands#profile) - calculate percentage of reads mapped to each bin
+* [join_tables](https://github.com/Ecogenomics/CheckM/wiki/Utility-Commands#join_tables) - join tab-separated value tables containing bin information
+* [ssu_finder](https://github.com/Ecogenomics/CheckM/wiki/Utility-Commands#ssu_finder) - identify SSU (16S/18S) rRNAs in sequences
+* [bin_compare](https://github.com/Ecogenomics/CheckM/wiki/Utility-Commands#bin_compare) - compare two sets of bins (e.g., from alternative binning methods)

@@ -54,4 +54,5 @@ _Utility functions_
 * bin_compare: compare two sets of bins (e.g., from alternative binning methods)
 
 For more information on any of these commands type:
+
 `> checkm COMMAND –h`

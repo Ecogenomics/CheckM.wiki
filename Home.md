@@ -26,6 +26,12 @@
 # Plots
 * [[Plots]] - plot suitable for assessing bin quality
 
-# dsf
+# Bin Exploration and Modification
+[[Bin Exploration and Modification]]
+* [[Merge]]: identify bins with complementary sets of marker genes
+* [[Outliers]]: identify outliers in bins relative to reference distributions
+* [[Modify]]: modify sequences in a bin
+* [[Unique]]: ensure no sequences are assigned to multiple bins
+
 * [[Bin Exploration and Modification]] - exploring or modifying genome bins
 * [[Utility Functions]] - additional functionality

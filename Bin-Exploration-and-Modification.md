@@ -3,17 +3,17 @@ Checks each putative genome and ensures no sequences has been assigned to multip
 
 Example: `> checkm unique ./bins`
 
-## Merge
+## merge
 Identifies genome bins with complementary sets of marker genes. Merging such bins will result in a notable increase in completeness with only a marginal, or no, increase in contamination. Caution must be exercised before merging two bins. To identify complementary sets of marker genes, a common set of markers must be sought after in each bin. We generally consider both the bacterial and archaeal sets produced by the `taxon_set` command. It is entirely possible that two bins will have complementary sets of marker genes, but should not be merged. We have observed this situation many times. Additional information should be used to confirm the merging of bins. We only merge bins after verifying that they have similar genomic characteristics (e.g., GC, coverage) and are placed in similar locations within a reference genome tree. This information is available using the `qa` and `tree_qa` commands, respectively.
 
 Example: `> checkm merge lineage.ms ./bins ./output`
 
-## Outliers
+## outliers
 Produces a table indicating sequences within genome bins that are outliers in either GC, tetranucleotide (TD), or coding density (CD) space relative to the expected distribution of these genomic statistics. The expected distribution was pre-calculated from references genomes and the percentile used to identify outliers can be set with the `-d` flag (default=95). This command requires a file indicating the tetranucleotide signature of all sequences within the genome bins. This file can be creates with the `tetra` command.
 
 Example: `> checkm outliers ./bins tetra.tsv outliers.tsv`
 
-## Modify
+## modify
 This is an experimental command that allows sequences to be added or removed from a genome bin. It is also compatible with the `outliers` function which allows all sequences within a putative genome identified as an outlier to be removed. Caution is warranted here as we have not explored the rate at which sequences identified as outliers do not belong in a genome bin. 
 
 Example: `checkm modify -r seq_id1 -r seq_id2 seqs.fna bin.fna new_bin.fna`

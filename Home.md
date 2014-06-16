@@ -9,7 +9,7 @@
 * [Known Issues](https://github.com/Ecogenomics/CheckM/wiki/Bugs-and-Feature-Requests#Known-Issues) - Are there any known issues?
 
 # Installation
-* [[Install]] - How can I install CheckM?
+* [[Installation]] - How can I install CheckM?
 
 # Quick Start
 * [[Typical Workflow]] - What is the typical workflow for CheckM?

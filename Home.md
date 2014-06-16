@@ -1,19 +1,19 @@
 # Introduction
-* [About](https://github.com/Ecogenomics/CheckM/wiki/Introduction#About) - What is CheckM?
-* [Citing](https://github.com/Ecogenomics/CheckM/wiki/Introduction#Citing)  - How can I cite CheckM?
-* [Contact Information](https://github.com/Ecogenomics/CheckM/wiki/Introduction#Contact-Information)  - Who should I contact?
+* [About](https://github.com/Ecogenomics/CheckM/wiki/Introduction#about) - What is CheckM?
+* [Citing](https://github.com/Ecogenomics/CheckM/wiki/Introduction#citing)  - How can I cite CheckM?
+* [Contact Information](https://github.com/Ecogenomics/CheckM/wiki/Introduction#contact-information)  - Who should I contact?
 
 # Bugs and Feature Requests
-* [Bug Report](https://github.com/Ecogenomics/CheckM/wiki/Bugs-and-Feature-Requests#Bug-Report) - How can I report a bug?
-* [Feature Requests](https://github.com/Ecogenomics/CheckM/wiki/Bugs-and-Feature-Requests#Feature-Requests) - How can I request a new feature?
-* [Known Issues](https://github.com/Ecogenomics/CheckM/wiki/Bugs-and-Feature-Requests#Known-Issues) - Are there any known issues?
+* [Bug Report](https://github.com/Ecogenomics/CheckM/wiki/Bugs-and-Feature-Requests#bug-report) - How can I report a bug?
+* [Feature Requests](https://github.com/Ecogenomics/CheckM/wiki/Bugs-and-Feature-Requests#feature-requests) - How can I request a new feature?
+* [Known Issues](https://github.com/Ecogenomics/CheckM/wiki/Bugs-and-Feature-Requests#known-issues) - Are there any known issues?
 
 # Installation
-* [Installation](https://github.com/Ecogenomics/CheckM/wiki/Installation#How-to-install-CheckM) - How can I install CheckM?
+* [Installation](https://github.com/Ecogenomics/CheckM/wiki/Installation#how-to-install-checkm) - How can I install CheckM?
 
 # Quick Start
-* [Typical Workflow](https://github.com/Ecogenomics/CheckM/wiki/Quick-Start#Typical-Workflow) - What is the typical workflow for CheckM?
-* [Example Usage](https://github.com/Ecogenomics/CheckM/wiki/Quick-Start#Example-Usage) - How do I run CheckM?
+* [Typical Workflow](https://github.com/Ecogenomics/CheckM/wiki/Quick-Start#typical-workflow) - What is the typical workflow for CheckM?
+* [Example Usage](https://github.com/Ecogenomics/CheckM/wiki/Quick-Start#example-usage) - How do I run CheckM?
 
 # Command Line Overview
 * [[Overview]] - list of all CheckM features

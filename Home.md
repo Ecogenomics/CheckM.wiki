@@ -19,10 +19,13 @@
 * [[Overview]] - list of all CheckM features
 
 # Workflows
-* [[Workflows]]
-* [[Linage-specific Workflow]] - genome quality estimates with lineage-specific markers
-* [[Taxonomic-specific Workflow]] - genome quality estimates with taxonomic-specific markers
-* [[Using Custom Marker Genes]] - genome quality estimates with custom markers
+* [Lineage-specific Workflow](https://github.com/Ecogenomics/CheckM/wiki/Workflows#Lineage-specific-Workflow) - genome quality estimates with lineage-specific markers
+* [Taxonomic-specific Workflow](https://github.com/Ecogenomics/CheckM/wiki/Workflows#Taxonomic-specific-Workflow) - genome quality estimates with taxonomic-specific markers
+* [Using Custom Marker Genes](https://github.com/Ecogenomics/CheckM/wiki/Workflows#Using-Custom-Marker-Genes) - genome quality estimates with custom markers
+
+# Plots
 * [[Plots]] - producing plot suitable for assessing bin quality
+
+# dsf
 * [[Bin Exploration and Modification]] - exploring or modifying genome bins
 * [[Additional Utility Functions]] - additional functionality

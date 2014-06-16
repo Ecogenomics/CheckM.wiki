@@ -24,8 +24,19 @@
 * [Using Custom Marker Genes](https://github.com/Ecogenomics/CheckM/wiki/Workflows#using-custom-marker-genes) - genome quality estimates with custom markers
 
 # Plots
-* [[Plots]]
-
+* [bin_qa_plot](https://github.com/Ecogenomics/CheckM/wiki/Plots#bin_qa_plot) - bar plot of bin completeness, contamination, and strain heterogeneity
+* [gc_plot](https://github.com/Ecogenomics/CheckM/wiki/Plots#gc_plot) - create GC histogram and delta-GC plot
+* [coding_plot](https://github.com/Ecogenomics/CheckM/wiki/Plots#coding_plot) - create coding density (CD) histogram and delta-CD plot
+* [tetra_plot](https://github.com/Ecogenomics/CheckM/wiki/Plots#tetra_plot) - create tetranucleotide distance (TD) histogram and delta-TD plot
+* [dist_plot](https://github.com/Ecogenomics/CheckM/wiki/Plots#dist_plot) - create image with GC, CD, and TD distribution plots together
+* [nx_plot](https://github.com/Ecogenomics/CheckM/wiki/Plots#nx_plot) - create Nx-plots
+* [len_plot](https://github.com/Ecogenomics/CheckM/wiki/Plots#len_plot) - cumulative sequence length plot
+* [len_hist](https://github.com/Ecogenomics/CheckM/wiki/Plots#len_hist) - sequence length histogram
+* [marker_plot](https://github.com/Ecogenomics/CheckM/wiki/Plots#marker_plot) - plot position of marker genes on sequences
+* [par_plot](https://github.com/Ecogenomics/CheckM/wiki/Plots#par_plot) - parallel coordinate plot of GC and coverage
+* [gc_bias_plot](https://github.com/Ecogenomics/CheckM/wiki/Plots#gc_bias_plot) - plot bin coverage as a function of GC
+* [cov_pca](https://github.com/Ecogenomics/CheckM/wiki/Plots#cov_pca) - PCA plot of coverage profiles
+* [tetra_pca](https://github.com/Ecogenomics/CheckM/wiki/Plots#tetra_pca) - PCA plot of tetranucleotide signatures
 
 # Bin Exploration and Modification
 * [unique](https://github.com/Ecogenomics/CheckM/wiki/Bin-Exploration-and-Modification#unique) - ensure no sequences are assigned to multiple bins

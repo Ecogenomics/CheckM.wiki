@@ -1,1 +1,0 @@
-CheckM is in active development and we are interested in discussing all potential applications of this software. We encourage you to send suggestions for new features to Donovan Parks (donovan.parks [at] gmail.com). 

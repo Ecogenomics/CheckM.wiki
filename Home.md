@@ -16,10 +16,10 @@
 * [[Example Usage]] - How do I run CheckM?
 
 # Usage
-* [[Command Line Overview]] - overview of the features supported by CheckM
-* [[Linage-specific Workflow]] - obtaining genome quality estimates with lineage-specific markers
-* [[Taxonomic-specific Workflow]] - obtaining genome quality estimates with taxonomic-specific markers
-* [[Using Custom Marker Genes]] - obtaining genome quality estimates with custom markers
+* [[Command Line Overview]] - overview of features
+* [[Linage-specific Workflow]] - genome quality estimates with lineage-specific markers
+* [[Taxonomic-specific Workflow]] - genome quality estimates with taxonomic-specific markers
+* [[Using Custom Marker Genes]] - genome quality estimates with custom markers
 * [[Plots]] - producing plot suitable for assessing bin quality
 * [[Bin Exploration and Modification]] - exploring or modifying genome bins
 * [[Additional Utility Functions]] - additional functionality

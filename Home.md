@@ -1,8 +1,7 @@
 # Introduction
-* [[Introduction]]
-* [[About]] - What is CheckM?
-* [[Citing]] - How can I cite CheckM?
-* [[Contact Information]] - Who should I contact?
+* [About](https://github.com/Ecogenomics/CheckM/wiki/Introduction#About) - What is CheckM?
+* [Citing](https://github.com/Ecogenomics/CheckM/wiki/Introduction#Citing)  - How can I cite CheckM?
+* [Contact Information](https://github.com/Ecogenomics/CheckM/wiki/Introduction#Contact-Information)  - Who should I contact?
 
 # Bugs and Feature Requests
 * [Bug Report](https://github.com/Ecogenomics/CheckM/wiki/Bugs-and-Feature-Requests#Bug-Report) - How can I report a bug?

@@ -5,7 +5,7 @@
 
 # Bugs and Feature Requests
 * [[Bugs and Feature Requests]]
-* [[Report Bug]] - How can I report a bug?
+* [Bug Report](https://github.com/Ecogenomics/CheckM/wiki/Bugs-and-Feature-Requests#Bug-Report) - How can I report a bug?
 * [[Feature Requests]] - How can I request a new feature?
 * [[Known Issues]] - Are there any known issues?
 

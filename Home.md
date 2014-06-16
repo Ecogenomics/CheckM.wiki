@@ -4,10 +4,9 @@
 * [[Contact Information]] - Who should I contact?
 
 # Bugs and Feature Requests
-* [[Bugs and Feature Requests]]
 * [Bug Report](https://github.com/Ecogenomics/CheckM/wiki/Bugs-and-Feature-Requests#Bug-Report) - How can I report a bug?
-* [[Feature Requests]] - How can I request a new feature?
-* [[Known Issues]] - Are there any known issues?
+* [Feature Requests](https://github.com/Ecogenomics/CheckM/wiki/Bugs-and-Feature-Requests#Feature-Requests) - How can I request a new feature?
+* [Known Issues](https://github.com/Ecogenomics/CheckM/wiki/Bugs-and-Feature-Requests#Known-Issues) - Are there any known issues?
 
 # Installation
 * [[Install]] - How can I install CheckM?

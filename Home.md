@@ -1,37 +1,25 @@
 # Introduction
+* [[About]] - What is CheckM?
+* [[Citing]] - How can I cite CheckM?
+* [[Contact Information]] - Who should I contact?
 
-* [[About CheckM]] - What is CheckM?
-* [[Contact Information]] - Who can I contact
-* [[Basic usage]] - Basic usage concept examples underlying Ruby-FFI
-* [[Issues]] - Real-world(ish) examples
-* [[Windows Examples]] - Real-world(ish) examples using the Windows API
-* [[Presentations]] - Talks and Presentations about FFI and related projects
-
-# Issues
+# Bugs and Feature Requests
 * [[Report Bug]] - How can I report a bug?
-* [[Known Issues]] - A list of known issues
+* [[Feature Requests]] - How can I request a new feature?
+* [[Known Issues]] - Are there any known issues?
 
 # Installation
-
-* "Mailing list":http://groups.google.com/group/ruby-ffi - Ask for support here!
-* "rdoc":http://rdoc.info/projects/ffi/ffi - detailed documentation here
-* [[Loading Libraries]] - Tips on using `ffi_lib`.
-* [[Enums]] - Using enums with FFI
-* [[Structs]] - Using structs with FFI
-* [[Types]] - A list of the supported types (like @:int@, etc.)
-* [[Binary Data]] - Handling binary data with FFI
+* [[Install]] - How can I install CheckM?
 
 # Quick Start
-
-* [[Projects Using FFI]] - A list of projects using FFI
-* [[Proposal for standard 1.0 API]] - consolidating the lessons learned
+* [[Typical Workflow]] - What is the typical workflow for CheckM?
+* [[Example Usage]] - How do I run CheckM?
 
 # Usage
-
-* [[Command Line Overview]] - A list of projects using FFI
-* [[Linage-specific Workflow]] - consolidating the lessons learned
-* [[Taxonomic-specific Workflow]] - consolidating the lessons learned
-* [[Using Custom Marker Genes]] - consolidating the lessons learned
-* [[CheckM Plots]] - consolidating the lessons learned
-* [[Bin Exploration and Modification]] - consolidating the lessons learned
-* [[Additional Utility Functions]] - consolidating the lessons learned
+* [[Command Line Overview]] - overview of the features supported by CheckM
+* [[Linage-specific Workflow]] - obtaining genome quality estimates with lineage-specific markers
+* [[Taxonomic-specific Workflow]] - obtaining genome quality estimates with taxonomic-specific markers
+* [[Using Custom Marker Genes]] - obtaining genome quality estimates with custom markers
+* [[Plots]] - producing plot suitable for assessing bin quality
+* [[Bin Exploration and Modification]] - exploring or modifying genome bins
+* [[Additional Utility Functions]] - additional functionality

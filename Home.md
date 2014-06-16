@@ -27,11 +27,11 @@
 * [[Plots]] - plot suitable for assessing bin quality
 
 # Bin Exploration and Modification
-[[Bin Exploration and Modification]]
-* [[Merge]]: identify bins with complementary sets of marker genes
-* [[Outliers]]: identify outliers in bins relative to reference distributions
-* [[Modify]]: modify sequences in a bin
-* [[Unique]]: ensure no sequences are assigned to multiple bins
+* [Unique](https://github.com/Ecogenomics/CheckM/wiki/Bin-Exploration-and-Modification#unique) - ensure no sequences are assigned to multiple bins
+* [Merge](https://github.com/Ecogenomics/CheckM/wiki/Bin-Exploration-and-Modification#merge) - identify bins with complementary sets of marker genes
+* [Outliers](https://github.com/Ecogenomics/CheckM/wiki/Bin-Exploration-and-Modification#outliers) - identify outliers in bins relative to reference distributions
+* [Modify](https://github.com/Ecogenomics/CheckM/wiki/Bin-Exploration-and-Modification#modify) - modify sequences in a bin
+
 
 * [[Bin Exploration and Modification]] - exploring or modifying genome bins
 * [[Utility Functions]] - additional functionality

@@ -13,7 +13,7 @@
 
 # Quick Start
 * [[Typical Workflow]] - What is the typical workflow for CheckM?
-* [[Typical Workflow | Example Usage]](#Usage) - How do I run CheckM?
+* [Typical Workflow | Example Usage](#Usage) - How do I run CheckM?
 
 # Usage
 * [[Command Line Overview]] - overview of features

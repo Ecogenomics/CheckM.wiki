@@ -23,6 +23,8 @@
 * [Taxonomic-specific Workflow](https://github.com/Ecogenomics/CheckM/wiki/Workflows#Taxonomic-specific-Workflow) - genome quality estimates with taxonomic-specific markers
 * [Using Custom Marker Genes](https://github.com/Ecogenomics/CheckM/wiki/Workflows#Using-Custom-Marker-Genes) - genome quality estimates with custom markers
 
+[test](https://github.com/Ecogenomics/CheckM/wiki/Workflows#Test) 
+
 # Plots
 * [[Plots]] - plot suitable for assessing bin quality
 

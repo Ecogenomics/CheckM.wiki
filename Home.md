@@ -28,4 +28,4 @@
 
 # dsf
 * [[Bin Exploration and Modification]] - exploring or modifying genome bins
-* [[Additional Utility Functions]] - additional functionality
+* [[Utility Functions]] - additional functionality

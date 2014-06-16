@@ -33,9 +33,18 @@ The `taxon_set` command is used to produce a marker set for a specific taxon:
 
 `> checkm taxon_list phylum Cyanobacteria cyanobacteria.ms`
 
-This marker file produced by the `taxon_list` command is passed to the `analyze` command in order to identify marker genes within each genome bin and estimate its completeness and contamination. All putative genomes to be analyzed must reside in a single `bins` directory. CheckM assumes genome bins are in FASTA format with the extension ‘fna’, though this can be changed with the –x flag. Finally, the `qa` command can be used to produce different tables summarizing the quality of each genome bin.
+This marker file produced by the `taxon_list` command is passed to the `analyze` command in order to identify marker genes within each genome bin and estimate its completeness and contamination. All putative genomes to be analyzed must reside in a single `bins` directory. CheckM assumes genome bins are in FASTA format with the extension ‘fna’, though this can be changed with the `–x` flag. Finally, the `qa` command can be used to produce different tables summarizing the quality of each genome bin.
 For convenience, the above workflow can be executed in a single step:
 
 `> checkm taxonomy_wf <rank> <taxon> <bin folder> <output folder>`
 
 ## Using Custom Marker Genes
+
+CheckM supports using custom marker genes for assessing genome completeness and contamination. The desired marker genes must be specified as hidden markov models (HMMs) constructed with [HMMER](http://hmmer.janelia.org/). Genome quality can be assessed using these marker genes as follows:
+
+```
+> checkm analyze <custom HMM file> <bin folder> <output folder>
+> checkm qa <custom HMM file> <output folder>
+```
+
+This HMM file is passed to the `analyze` command in order to identify marker genes and estimate the completeness and contamination of each genome bin. Finally, the `qa` command can be used to produce different tables summarizing the quality of each genome bin.

@@ -1,4 +1,5 @@
 ## Lineage-specific Workflow
+<a name="Lineage"></a>
 The recommended workflow for assessing the completeness and contamination of genome bins is to use lineage-specific marker sets. This workflow consists of 4 mandatory (M) steps and 1 recommended (R) step:
 
 ```
@@ -16,6 +17,7 @@ For convenience, the above workflow can be executed in a single step:
 `> checkm lineage_wf <bin folder> <output folder>`
 
 ## Taxonomic-specific Workflow
+<a name="Taxonomic"></a>
 In some cases it is convenient to analyze all genome bins with the same marker set. A common example would be a set of genomes from the same taxonomic group. The workflow for using a taxonomic-specific marker set consists of 3 mandatory (M) steps and 1 recommended (R) step:
 
 ```
@@ -39,7 +41,7 @@ For convenience, the above workflow can be executed in a single step:
 `> checkm taxonomy_wf <rank> <taxon> <bin folder> <output folder>`
 
 # Using Custom Marker Genes
-
+<a name="Custom"></a>
 CheckM supports using custom marker genes for assessing genome completeness and contamination. The desired marker genes must be specified as hidden markov models (HMMs) constructed with [HMMER](http://hmmer.janelia.org/). Genome quality can be assessed using these marker genes as follows:
 
 ```
@@ -48,7 +50,3 @@ CheckM supports using custom marker genes for assessing genome completeness and 
 ```
 
 This HMM file is passed to the `analyze` command in order to identify marker genes and estimate the completeness and contamination of each genome bin. Finally, the `qa` command can be used to produce different tables summarizing the quality of each genome bin.
-
-# Test
-<a name="Test"></a>
-test

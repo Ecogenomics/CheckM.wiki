@@ -24,7 +24,8 @@
 * [Using Custom Marker Genes](https://github.com/Ecogenomics/CheckM/wiki/Workflows#using-custom-marker-genes) - genome quality estimates with custom markers
 
 # Plots
-* [[Plots]] - plot suitable for assessing bin quality
+* [[Plots]]
+
 
 # Bin Exploration and Modification
 * [unique](https://github.com/Ecogenomics/CheckM/wiki/Bin-Exploration-and-Modification#unique) - ensure no sequences are assigned to multiple bins

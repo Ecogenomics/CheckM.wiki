@@ -6,7 +6,7 @@ Given a set of genome bins along with a FASTA file of sequences determined which
 Example: `> checkm unbinned ./bins seqs.fna unbinned.fna unbinned_stats.tsv`
 
 ## coverage
-Produces coverage profiles for all sequences within a set of genome bins. This command requires indexed and sorted BAM files produced with a tool such as BWA (http://bio-bwa.sourceforge.net). Coverage profiles are required for a number of the plots produced by CheckM.
+Produces coverage profiles for all sequences within a set of genome bins. This command requires indexed and sorted BAM files produced with a tool such as [BWA](http://bio-bwa.sourceforge.net). Coverage profiles are required for a number of the plots produced by CheckM.
 
 Example: `> checkm coverage ./bins coverage.tsv example_1.bam example_2.bam`
 

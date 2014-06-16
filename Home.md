@@ -12,9 +12,8 @@
 * [Installation](https://github.com/Ecogenomics/CheckM/wiki/Installation#How-to-install-CheckM) - How can I install CheckM?
 
 # Quick Start
-* [[Quick Start]]
-* [[Typical Workflow]] - What is the typical workflow for CheckM?
-* [https://github.com/Ecogenomics/CheckM/wiki/Typical-Workflow|Example Usage](#Usage) - How do I run CheckM?
+* [Typical Workflow](https://github.com/Ecogenomics/CheckM/wiki/Quick-Start#Typical-Workflow) - What is the typical workflow for CheckM?
+* [Example Usage](https://github.com/Ecogenomics/CheckM/wiki/Quick-Start#Example-Usage) - How do I run CheckM?
 
 # Usage
 * [[Command Line Overview]] - overview of features

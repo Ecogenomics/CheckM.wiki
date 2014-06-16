@@ -38,7 +38,7 @@ For convenience, the above workflow can be executed in a single step:
 
 `> checkm taxonomy_wf <rank> <taxon> <bin folder> <output folder>`
 
-## Using Custom Marker Genes
+# Using Custom Marker Genes
 
 CheckM supports using custom marker genes for assessing genome completeness and contamination. The desired marker genes must be specified as hidden markov models (HMMs) constructed with [HMMER](http://hmmer.janelia.org/). Genome quality can be assessed using these marker genes as follows:
 

@@ -8,6 +8,12 @@ Our companion tool [GroopM](http://minillinim.github.io/GroopM/) can be used to 
 If you use CheckM in your research, please cite: 
 * Parks DH, Imelfort M, Skennerton CT, Hugenholtz P, Tyson GW. 2014. **Assessing the quality of microbial genomes recovered from isolates, single cells, and metagenomes**. _In preparation_.
 
+CheckM relies on several other software packages, please consider also citing:
+
+* [pplacer](http://matsen.fhcrc.org/pplacer/): Matsen FA, Kodner RB, Armbrust EV. 2010. pplacer: linear time maximum-likelihood and Bayesian phylogenetic placement of sequences onto a fixed reference tree. BMC Bioinformatics 11: doi:10.1186/1471-2105-11-538.
+* [prodigal](http://prodigal.ornl.gov/): Hyatt D, Locascio PF, Hauser LJ, Uberbacher EC. 2012. Gene and translation initiation site prediction in metagenomic sequences. Bioinformatics 28: 2223-2230.
+* [HMMER](http://hmmer.janelia.org/): http://hmmer.janelia.org/
+
 ## Contact Information
 
 CheckM is in active development and we are interested in discussing all potential applications of this software. Inquiries can be sent to Donovan Parks (donovan.parks [at] gmail.com). 

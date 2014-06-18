@@ -10,6 +10,7 @@
 
 # Installation
 * [Installation](https://github.com/Ecogenomics/CheckM/wiki/Installation#how-to-install-checkm) - How can I install CheckM?
+* [Unit tests](https://github.com/Ecogenomics/CheckM/wiki/Installation#unit-tests) - How can I test my CheckM installation?
 
 # Quick Start
 * [Typical Workflow](https://github.com/Ecogenomics/CheckM/wiki/Quick-Start#typical-workflow) - What is the typical workflow for CheckM?

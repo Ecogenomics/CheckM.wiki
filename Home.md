@@ -25,6 +25,7 @@
 * [Using Custom Marker Genes](https://github.com/Ecogenomics/CheckM/wiki/Workflows#using-custom-marker-genes) - genome quality estimates with custom markers
 
 # Genome Quality Commands
+[[Genome Quality Commands]]
 * [tree] - place bins in the reference genome tree
 * [tree_qa] - assess phylogenetic markers found in each bin
 * [lineage_set] - infer lineage-specific marker sets for each bin

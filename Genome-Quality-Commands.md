@@ -40,14 +40,33 @@ _Optional paramters_:
 # lineage_set
 Infer lineage-specific marker sets for each bin.
 
+```
+> checkm lineage_set <output folder> <marker file>
+```
+
 # taxon_list
 List available taxonomic-specific marker sets.
 
+```
+> checkm taxon_list 
+```
 # taxon_set
 Infer taxonomic-specific marker set.
+
+```
+> checkm taxon_set <rank> <taxon> <marker file>
+```
 
 # analyze
 Identify marker genes in bins.
 
+```
+> checkm analyze <marker file> <bin folder> <output folder>
+```
+
 # qa
 Assess bins for contamination and completeness.
+
+```
+> checkm qa <marker file> <output folder>
+```

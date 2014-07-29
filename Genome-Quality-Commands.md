@@ -17,9 +17,9 @@ _Optional paramters_:
 
 # tree_qa
 
-'''
+```
 > checkm tree_qa <output folder>
-'''
+```
 
 _Required parameters_:
 * tree_folder: output folder specified during `tree` command

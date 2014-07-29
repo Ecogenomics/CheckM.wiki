@@ -1,4 +1,5 @@
 # tree
+Place bins in the reference genome tree.
 
 ```
 > checkm tree <bin folder> <output folder>
@@ -16,6 +17,7 @@ _Optional paramters_:
 * -q, --quiet: suppress console output
 
 # tree_qa
+Assess phylogenetic markers found in each bin.
 
 ```
 > checkm tree_qa <output folder>
@@ -36,11 +38,16 @@ _Optional paramters_:
 * -q, --quiet: suppress console output
 
 # lineage_set
+Infer lineage-specific marker sets for each bin.
 
 # taxon_list
+List available taxonomic-specific marker sets.
 
 # taxon_set
+Infer taxonomic-specific marker set.
 
 # analyze
+Identify marker genes in bins.
 
 # qa
+Assess bins for contamination and completeness.

@@ -34,7 +34,7 @@ _Optional paramters_:
  * 4. genome tree in Newick format decorated with taxonomy strings
  * 5. multiple sequence alignment of reference genomes and bins
 * -f, --file: print results to file
-* --tab_table: print tab-separated values table
+* --tab_table: for tabular outputs, print a tab-separated values table instead of a table formatted for console output
 * -q, --quiet: suppress console output
 
 # lineage_set

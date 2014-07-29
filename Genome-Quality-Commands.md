@@ -1,4 +1,4 @@
-# tree
+# Tree Command
 
 # tree_qa
 

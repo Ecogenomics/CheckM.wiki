@@ -19,10 +19,19 @@
 # Command Line Overview
 * [[Overview]] - list of all CheckM features
 
-# Workflows
+# Common Workflow Overview
 * [Lineage-specific Workflow](https://github.com/Ecogenomics/CheckM/wiki/Workflows#lineage-specific-workflow) - genome quality estimates with lineage-specific markers
 * [Taxonomic-specific Workflow](https://github.com/Ecogenomics/CheckM/wiki/Workflows#taxonomic-specific-workflow) - genome quality estimates with taxonomic-specific markers
 * [Using Custom Marker Genes](https://github.com/Ecogenomics/CheckM/wiki/Workflows#using-custom-marker-genes) - genome quality estimates with custom markers
+
+# Genome Quality Commands
+* [tree] - place bins in the reference genome tree
+* [tree_qa] - assess phylogenetic markers found in each bin
+* [lineage_set] - infer lineage-specific marker sets for each bin
+* [taxon_list] - list available taxonomic-specific marker sets
+* [taxon_set] - infer taxonomic-specific marker set
+* [analyze] - identify marker genes in bins
+* [qa] - assess bins for contamination and completeness
 
 # Plots
 * [bin_qa_plot](https://github.com/Ecogenomics/CheckM/wiki/Plots#bin_qa_plot) - bar plot of bin completeness, contamination, and strain heterogeneity

@@ -33,7 +33,7 @@ _Optional paramters_:
  * 3. genome tree in Newick format decorated with IMG genome ids
  * 4. genome tree in Newick format decorated with taxonomy strings
  * 5. multiple sequence alignment of reference genomes and bins
-* -f, --file: print results to file
+* -f, --file: print results to file instead of the console
 * --tab_table: for tabular outputs, print a tab-separated values table instead of a table formatted for console output
 * -q, --quiet: suppress console output
 

@@ -26,10 +26,10 @@
 
 # Genome Quality Commands
 * [tree](https://github.com/Ecogenomics/CheckM/wiki/Genome-Quality-Commands#tree) - place bins in the reference genome tree
-* [tree_qa](https://github.com/Ecogenomics/CheckM/wiki/Genome-Quality-Commands#tree-qa) - assess phylogenetic markers found in each bin
-* [lineage_set](https://github.com/Ecogenomics/CheckM/wiki/Genome-Quality-Commands#lineage-set) - infer lineage-specific marker sets for each bin
-* [taxon_list](https://github.com/Ecogenomics/CheckM/wiki/Genome-Quality-Commands#taxon-list) - list available taxonomic-specific marker sets
-* [taxon_set](https://github.com/Ecogenomics/CheckM/wiki/Genome-Quality-Commands#taxon-set) - infer taxonomic-specific marker set
+* [tree_qa](https://github.com/Ecogenomics/CheckM/wiki/Genome-Quality-Commands#tree_qa) - assess phylogenetic markers found in each bin
+* [lineage_set](https://github.com/Ecogenomics/CheckM/wiki/Genome-Quality-Commands#lineage_set) - infer lineage-specific marker sets for each bin
+* [taxon_list](https://github.com/Ecogenomics/CheckM/wiki/Genome-Quality-Commands#taxon_list) - list available taxonomic-specific marker sets
+* [taxon_set](https://github.com/Ecogenomics/CheckM/wiki/Genome-Quality-Commands#taxon_set) - infer taxonomic-specific marker set
 * [analyze](https://github.com/Ecogenomics/CheckM/wiki/Genome-Quality-Commands#analyze) - identify marker genes in bins
 * [qa](https://github.com/Ecogenomics/CheckM/wiki/Genome-Quality-Commands#qa) - assess bins for contamination and completeness
 

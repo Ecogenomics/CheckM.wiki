@@ -28,11 +28,11 @@ _Required parameters_:
 
 _Optional paramters_:
 * -o, --out_format: specifies desired output (1-5)
-** 1. brief summary of genome tree placement
-** 2. detailed summary of genome tree placement including lineage-specific statistics
-** 3. genome tree in Newick format decorated with IMG genome ids
-** 4. genome tree in Newick format decorated with taxonomy strings
-** 5. multiple sequence alignment of reference genomes and bins
+ * 1. brief summary of genome tree placement
+ * 2. detailed summary of genome tree placement including lineage-specific statistics
+ * 3. genome tree in Newick format decorated with IMG genome ids
+ * 4. genome tree in Newick format decorated with taxonomy strings
+ * 5. multiple sequence alignment of reference genomes and bins
 * -f, --file: print results to file
 * --tab_table: print tab-separated values table
 * -q, --quiet: suppress console output

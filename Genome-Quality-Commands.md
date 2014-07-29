@@ -9,7 +9,7 @@ _Required parameters_:
 * bin_folder: folder containing bins (fasta format)
 * out_folder: folder to write output files
 
-_Optional paramters_:
+_Optional parameters_:
 * --ali: generate HMMER alignment file for each bin in `./<output folder>/bins/<bin name>`.
 * --nt: generate nucleotide gene sequences for each bin in `./<output folder>/bins/<bin name>`.
 * -x, --extension: extension of bins (other files in folder are ignored)
@@ -20,13 +20,13 @@ _Optional paramters_:
 Assess phylogenetic markers found in each bin.
 
 ```
-> checkm tree_qa <output folder>
+> checkm tree_qa <tree folder>
 ```
 
 _Required parameters_:
 * tree_folder: output folder specified during `tree` command
 
-_Optional paramters_:
+_Optional parameters_:
 * -o, --out_format: specifies desired output (1-5)
  * 1. brief summary of genome tree placement indicating the number of unique phylogenetically informative markers found, the number of markers found multiple times, and a taxon string indicating the placement of each bin within the genome tree
  * 2. detailed summary of genome tree placement giving a more detailed indication of where each bin is within the genome tree, general characteristics about each bin (e.g., GC, genome size, coding density), and general characteristics about reference genomes found in the same lineage as each bin (e.g., mean and standard deviation of GC)
@@ -41,8 +41,20 @@ _Optional paramters_:
 Infer lineage-specific marker sets for each bin.
 
 ```
-> checkm lineage_set <output folder> <marker file>
+> checkm lineage_set <tree folder> <marker file>
 ```
+
+_Required parameters_:
+* tree_folder: folder specified during `tree` command
+* marker_file: output file describing marker set for each bin
+
+_Optional parameters_:
+* -u, --unique: minimum number of unique phylogenetic markers required to use lineage-specific marker set, otherwise a domain-level marker set is used
+* -m, --multi: maximum number of multi-copy phylogenetic markers before defaulting to domain-level marker set
+* --force_domain: use domain-level marker sets for all bins
+* --refinement: [Experimental] perform lineage-specific marker set refinement (not currently recommended)
+* -r, --num_genomes_refine: [Experimental] minimum reference genomes required to refine marker set
+* -q, --quiet: suppress console output
 
 # taxon_list
 List available taxonomic-specific marker sets.

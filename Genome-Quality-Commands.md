@@ -100,6 +100,10 @@ _Optional parameters_:
 * -t, --threads: number of threads
 * -q, --quiet: suppress console output
 
+_Outputs_:
+ * called gene files are placed in `./<output folder>/bins/<bin name>/prodigal.*`
+ * HMMER result files are placed in `./<output folder>/bins/<bin name>/hmmer.*`
+
 # qa
 Assess bins for contamination and completeness.
 
@@ -123,15 +127,19 @@ _Optional parameters_:
     * Completeness: estimated completeness
     * Contamination: estimated contamination
     * Strain heterogeneity: estimated strain heterogeneity
-  * 2. extended summary of bin statistics (includes GC, genome size, ...)
-  * 3. summary of bin completeness and contamination for ALL marker sets
-  * 4. list of marker names and their counts
-  * 5. matrix of marker counts
-  * 6. list of bin name, marker name, scaffold name
-  * 7. list of markers present multiple times in a bin
-  * 8. list of markers present multiple times on the same scaffold
-  * 9. list indicating marker genes within each bin
-  * 10. list of scaffold name, bin name, length, GC, coverage, marker name(s)
+  * 2. extended summary of bin quality (includes GC, genome size, coding density, ...)
+  * 3. summary of bin quality for increasingly basal lineage-specific marker sets
+    * Node Id: unique id of internal node in genome tree from which lineage-specific markers were inferred
+  * 4. list of marker genes for each bin along with the number of times each marker was identified
+    * Node Id: unique id of internal node in genome tree from which lineage-specific markers were inferred
+    * Marker lineage: indicates lineage used for inferring marker set
+    * _Useful for identifying lineage-specific gene loss or duplication_
+  * 5. list of bin name, marker gene id, and called gene id for each identified marker gene
+  * 6. list of marker genes present multiple times in a bin
+  * 7. list of marker genes present multiple times on the same scaffold
+    * Note: adjacent called genes matched to the same marker gene may indicate a true duplication event or a gene calling error. When possible CheckM will automatically resolve these errors when estimating completeness and contamination.
+  * 8. list indicating marker genes within each bin
+  * 9. list of scaffold name, bin name, length, GC, coverage, marker name(s)
 * --individual_markers: treat marker as independent (i.e., ignore co-located set structure)
 * --skip_orf_correction: skip identification of ORF calling errors affecting marker genes
 * --aai_strain: amino acid identity (AAI) threshold used to identify strain heterogeneity

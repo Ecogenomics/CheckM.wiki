@@ -10,8 +10,8 @@ _Required parameters_:
 * out_folder: folder to write output files
 
 _Optional parameters_:
-* --ali: generate HMMER alignment file for each bin in `./<output folder>/bins/<bin name>`.
-* --nt: generate nucleotide gene sequences for each bin in `./<output folder>/bins/<bin name>`.
+* --ali: generate HMMER alignment file for each bin in `./<output folder>/bins/<bin name>/hmmer.tree.hmmer3`.
+* --nt: generate nucleotide gene sequences for each bin in `./<output folder>/bins/<bin name>/prodigal.fna`.
 * -x, --extension: extension of bins (other files in folder are ignored)
 * -t, --threads: number of threads
 * -q, --quiet: suppress console output
@@ -87,6 +87,18 @@ Identify marker genes in bins.
 ```
 > checkm analyze <marker file> <bin folder> <output folder>
 ```
+
+_Required parameters_:
+* marker_file', help="markers for assessing bins (marker set or HMM file)")
+* bin_folder', help="folder containing bins (fasta format)")
+* out_folder', help="folder to write output files")
+
+_Optional parameters_:
+* --ali: generate HMMER alignment file for each bin in `./<output folder>/bins/<bin name>/hmmer.analyze.hmmer3`.
+* --nt: generate nucleotide gene sequences for each bin in `./<output folder>/bins/<bin name>/prodigal.fna`.
+* -x, --extension: extension of bins (other files in folder are ignored)
+* -t, --threads: number of threads
+* -q, --quiet: suppress console output
 
 # qa
 Assess bins for contamination and completeness.

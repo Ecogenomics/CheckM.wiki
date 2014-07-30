@@ -62,12 +62,24 @@ List available taxonomic-specific marker sets.
 ```
 > checkm taxon_list 
 ```
+
+_Optional parameters_:
+* --rank: restrict list to specified taxonomic rank (e.g., life, domain, phylum, ...)
+
 # taxon_set
-Infer taxonomic-specific marker set.
+Generate taxonomic-specific marker set.
 
 ```
 > checkm taxon_set <rank> <taxon> <marker file>
 ```
+
+_Required parameters_:
+* rank: taxonomic rank of desired taxonomic-specific marker set (e.g., domain)
+* taxon: taxon of interest (e.g., Bacteria)
+* marker_file: output file describing taxonomic-specific marker set
+
+_Optional parameters_:
+* -q, --quiet: suppress console output
 
 # analyze
 Identify marker genes in bins.

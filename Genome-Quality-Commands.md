@@ -10,7 +10,7 @@ _Required parameters_:
 * out_folder: folder to write output files
 
 _Optional parameters_:
-* --ali: generate HMMER alignment file for each bin in `./<output folder>/bins/<bin name>/hmmer.tree.hmmer3`.
+* --ali: generate HMMER alignment file for each bin in `./<output folder>/bins/<bin name>/hmmer.tree.ali.txt`.
 * --nt: generate nucleotide gene sequences for each bin in `./<output folder>/bins/<bin name>/prodigal.fna`.
 * -x, --extension: extension of bins (other files in folder are ignored)
 * -t, --threads: number of threads
@@ -89,12 +89,12 @@ Identify marker genes in bins.
 ```
 
 _Required parameters_:
-* marker_file', help="markers for assessing bins (marker set or HMM file)")
-* bin_folder', help="folder containing bins (fasta format)")
-* out_folder', help="folder to write output files")
+* marker_file: markers for assessing bins (marker set or HMM file)
+* bin_folder: folder containing bins (fasta format)
+* out_folder: folder to write output files
 
 _Optional parameters_:
-* --ali: generate HMMER alignment file for each bin in `./<output folder>/bins/<bin name>/hmmer.analyze.hmmer3`.
+* --ali: generate HMMER alignment file for each bin in `./<output folder>/bins/<bin name>/hmmer.analyze.ali.txt`.
 * --nt: generate nucleotide gene sequences for each bin in `./<output folder>/bins/<bin name>/prodigal.fna`.
 * -x, --extension: extension of bins (other files in folder are ignored)
 * -t, --threads: number of threads

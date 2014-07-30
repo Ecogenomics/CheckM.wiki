@@ -10,8 +10,8 @@ _Required parameters_:
 * out_folder: folder to write output files
 
 _Optional parameters_:
-* --ali: generate HMMER alignment file for each bin in `./<output folder>/bins/<bin name>/hmmer.tree.ali.txt`.
-* --nt: generate nucleotide gene sequences for each bin in `./<output folder>/bins/<bin name>/prodigal.fna`.
+* --ali: generate HMMER alignment file for each bin in `./<output folder>/bins/<bin id>/hmmer.tree.ali.txt`.
+* --nt: generate nucleotide gene sequences for each bin in `./<output folder>/bins/<bin id>/prodigal.fna`.
 * -x, --extension: extension of bins (other files in folder are ignored)
 * -t, --threads: number of threads
 * -q, --quiet: suppress console output
@@ -94,15 +94,15 @@ _Required parameters_:
 * out_folder: folder to write output files
 
 _Optional parameters_:
-* --ali: generate HMMER alignment file for each bin in `./<output folder>/bins/<bin name>/hmmer.analyze.ali.txt`.
-* --nt: generate nucleotide gene sequences for each bin in `./<output folder>/bins/<bin name>/prodigal.fna`.
+* --ali: generate HMMER alignment file for each bin in `./<output folder>/bins/<bin id>/hmmer.analyze.ali.txt`.
+* --nt: generate nucleotide gene sequences for each bin in `./<output folder>/bins/<bin id>/prodigal.fna`.
 * -x, --extension: extension of bins (other files in folder are ignored)
 * -t, --threads: number of threads
 * -q, --quiet: suppress console output
 
 _Outputs_:
- * called gene files are placed in `./<output folder>/bins/<bin name>/prodigal.*`
- * HMMER result files are placed in `./<output folder>/bins/<bin name>/hmmer.*`
+ * called gene files are placed in `./<output folder>/bins/<bin id>/prodigal.*`
+ * HMMER result files are placed in `./<output folder>/bins/<bin id>/hmmer.*`
 
 # qa
 Assess bins for contamination and completeness.
@@ -118,7 +118,7 @@ _Required parameters_:
 _Optional parameters_:
 * -o, --out_format: specifies desired output (1-5)
   * 1. summary of bin completeness, contamination, and strain heterogeneity
-    * Bin Id: name of bin derived from input fasta file
+    * Bin Id: bin identifier derived from input fasta file
     * Marker lineage: indicates lineage used for inferring marker set
     * # genomes: number of reference genomes used to infer marker set
     * # markers: number of inferred marker genes
@@ -134,12 +134,12 @@ _Optional parameters_:
     * Node Id: unique id of internal node in genome tree from which lineage-specific markers were inferred
     * Marker lineage: indicates lineage used for inferring marker set
     * _Useful for identifying lineage-specific gene loss or duplication_
-  * 5. list of bin name, marker gene id, and called gene id for each identified marker gene
+  * 5. list of bin id, marker gene id, and called gene id for each identified marker gene
   * 6. list of marker genes present multiple times in a bin
   * 7. list of marker genes present multiple times on the same scaffold
-    * Note: adjacent called genes matched to the same marker gene may indicate a true duplication event or a gene calling error. When possible CheckM will automatically resolve these errors when estimating completeness and contamination.
-  * 8. list indicating marker genes within each bin
-  * 9. list of scaffold name, bin name, length, GC, coverage, marker name(s)
+    * _Note_: adjacent called genes matching the same marker gene may indicate a true duplication event or a gene calling error. When possible CheckM will automatically resolve these errors when estimating completeness and contamination. Adjacent called genes deemed to be a gene calling error by CheckM are marker with an asterisk (*).
+  * 8. list indicating position of each marker genes within a bin
+  * 9. list of scaffold statistics: scaffold id, bin id, length, GC, ..., identified marker gene(s)
 * --individual_markers: treat marker as independent (i.e., ignore co-located set structure)
 * --skip_orf_correction: skip identification of ORF calling errors affecting marker genes
 * --aai_strain: amino acid identity (AAI) threshold used to identify strain heterogeneity

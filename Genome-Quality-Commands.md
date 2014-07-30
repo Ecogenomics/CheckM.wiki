@@ -112,6 +112,17 @@ _Required parameters_:
 * analyze_folder: folder specified during `analyze` command
 
 _Optional parameters_:
+* -o, --out_format: specifies desired output (1-5)
+  * 1. summary of bin completeness and contamination
+  * 2. extended summary of bin statistics (includes GC, genome size, ...)
+  * 3. summary of bin completeness and contamination for ALL marker sets
+  * 4. list of marker names and their counts
+  * 5. matrix of marker counts
+  * 6. list of bin name, marker name, scaffold name
+  * 7. list of markers present multiple times in a bin
+  * 8. list of markers present multiple times on the same scaffold
+  * 9. list indicating marker genes within each bin
+  * 10. list of scaffold name, bin name, length, GC, coverage, marker name(s)
 * --individual_markers: treat marker as independent (i.e., ignore co-located set structure)
 * --skip_orf_correction: skip identification of ORF calling errors affecting marker genes
 * --aai_strain: amino acid identity (AAI) threshold used to identify strain heterogeneity
@@ -120,6 +131,7 @@ _Optional parameters_:
 * -e, --e_value: e-value cut-off (not used if model-specific thresholds are specified)
 * -l, --length: percent overlap between target and query (not used if model-specific thresholds are specified)
 * -c, --coverage_file: file containing coverage of each sequence; coverage information is appended to table type 2 when this file is provided (see `coverage` command)
+* -f, --file: print results to file instead of the console
 * --tab_table: for tabular outputs, print a tab-separated values table instead of a table formatted for console output
 * -t, --threads: number of threads
 * -q, --quiet: suppress console output

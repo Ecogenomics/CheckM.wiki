@@ -113,7 +113,16 @@ _Required parameters_:
 
 _Optional parameters_:
 * -o, --out_format: specifies desired output (1-5)
-  * 1. summary of bin completeness and contamination
+  * 1. summary of bin completeness, contamination, and strain heterogeneity
+   * Bin Id: name of bin derived from input fasta file
+   * Marker lineage: indicates lineage used for inferring marker set
+   * # genomes: number of reference genomes used to infer marker set
+   * # markers: number of inferred marker genes
+   * # marker sets: number of inferred co-located marker sets
+   * 0-5+: number of times each marker gene is identified
+   * Completeness: estimated completeness
+   * Contamination: estimated contamination
+   * Strain heterogeneity: estimated strain heterogeneity
   * 2. extended summary of bin statistics (includes GC, genome size, ...)
   * 3. summary of bin completeness and contamination for ALL marker sets
   * 4. list of marker names and their counts

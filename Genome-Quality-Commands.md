@@ -115,7 +115,7 @@ _Optional parameters_:
 * --individual_markers: treat marker as independent (i.e., ignore co-located set structure)
 * --skip_orf_correction: skip identification of ORF calling errors affecting marker genes
 * --aai_strain: amino acid identity (AAI) threshold used to identify strain heterogeneity
-* -a, --alignment_file: produce file showing alignment of multi-copy genes and their AAI identity
+* -a, --alignment_file: produce file showing alignment of multi-copy genes and their AAI identity which can be used to further assess strain heterogeneity
 * --ignore_thresholds: ignore model-specific score thresholds
 * -e, --e_value: e-value cut-off (not used if model-specific thresholds are specified)
 * -l, --length: percent overlap between target and query (not used if model-specific thresholds are specified)

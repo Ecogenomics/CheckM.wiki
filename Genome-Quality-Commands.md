@@ -106,3 +106,20 @@ Assess bins for contamination and completeness.
 ```
 > checkm qa <marker file> <output folder>
 ```
+
+_Required parameters_:
+* marker_file: marker file specified during `analyze` command
+* analyze_folder: folder specified during `analyze` command
+
+_Optional parameters_:
+* --individual_markers: treat marker as independent (i.e., ignore co-located set structure)
+* --skip_orf_correction: skip identification of ORF calling errors affecting marker genes
+* --aai_strain: amino acid identity (AAI) threshold used to identify strain heterogeneity
+* -a, --alignment_file: produce file showing alignment of multi-copy genes and their AAI identity
+* --ignore_thresholds: ignore model-specific score thresholds
+* -e, --e_value: e-value cut-off (not used if model-specific thresholds are specified)
+* -l, --length: percent overlap between target and query (not used if model-specific thresholds are specified)
+* -c, --coverage_file: file containing coverage of each sequence; coverage information is appended to table type 2 when this file is provided (see `coverage` command)
+* --tab_table: for tabular outputs, print a tab-separated values table instead of a table formatted for console output
+* -t, --threads: number of threads
+* -q, --quiet: suppress console output

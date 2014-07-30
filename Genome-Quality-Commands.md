@@ -137,6 +137,7 @@ _Optional parameters_:
   * 5. list of bin id, marker gene id, and called gene id for each identified marker gene
   * 6. list of marker genes present multiple times in a bin
   * 7. list of marker genes present multiple times on the same scaffold
+    * _Useful for identifying true gene duplication events, gene calling errors, or an assembly errors. See note below._
   * 8. list indicating position of each marker genes within a bin
   * 9. list of scaffold statistics: scaffold id, bin id, length, GC, ..., identified marker gene(s)
 * --individual_markers: treat marker as independent (i.e., ignore co-located set structure)
@@ -152,4 +153,4 @@ _Optional parameters_:
 * -t, --threads: number of threads
 * -q, --quiet: suppress console output
 
-_Note_: Adjacent called genes matching the same marker gene may indicate a true duplication event or a gene calling error. If adjacent genes hit distinct regions of the same marker gene HMM, CheckM assumes a gene calling error has occurred and concatenate the two genes. When this occurs, CheckM concatenates the gene ids of the two genes with a pair of ampersands (&&).
+_Note_: Adjacent called genes matching the same marker gene may indicate a true duplication event, a gene calling error, or an assembly error. If adjacent genes hit distinct regions of the same marker gene HMM, CheckM assumes a gene calling error has occurred and concatenate the two genes. When this occurs, CheckM concatenates the gene ids of the two genes with a pair of ampersands (&&).

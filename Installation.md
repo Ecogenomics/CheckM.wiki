@@ -3,6 +3,7 @@
 We recommend installing CheckM through [pip](https://pypi.python.org/pypi):
 
 `> pip install numpy`
+
 `> pip install checkm-genome`
 
 This will install CheckM and all its dependencies. CheckM relies on a number of precalculated data files. To install these run:

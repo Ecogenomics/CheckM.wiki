@@ -1,6 +1,25 @@
 ## How to install CheckM
 
-* TBD
+We recommend installing CheckM through [pip](https://pypi.python.org/pypi):
+
+`> pip install numpy`
+`> pip install checkm-genome`
+
+This will install CheckM and all its dependencies. CheckM relies on a number of precalculated data files. To install these run:
+
+`> checkm data update`
+
+This will prompt you for an installation directory for the required data files. You can update the data files in the future by re-running this command. That is it. CheckM is now ready.
+
+If desired, you can also download the [latest release of CheckM](https://github.com/Ecogenomics/CheckM/archive/0.9.0.tar.gz) and install it manually. CheckM has the following dependencies:
+
+* python >= 2.7 and < 3.0
+* numpy >= 1.8.0
+* scipy >= 0.9.0
+* matplotlib >= 1.3.1
+* pysam >= 0.7.4
+* dendropy >= 3.13.0
+* ScreamingBackpack >= 0.2.1
 
 ## Unit tests
 

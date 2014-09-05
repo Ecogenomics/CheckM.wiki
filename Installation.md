@@ -2,8 +2,8 @@
 
 CheckM requires the following programs to be on the system path:
 * [HMMER](http://hmmer.janelia.org/) (>3.0)
-* [prodigal](http://prodigal.ornl.gov/) (>
-* [pplacer](http://matsen.fhcrc.org/pplacer/)
+* [prodigal](http://prodigal.ornl.gov/) (>2.6)
+* [pplacer](http://matsen.fhcrc.org/pplacer/) (v1.1)
 
 We recommend installing CheckM through [pip](https://pypi.python.org/pypi):
 

@@ -2,14 +2,16 @@
 
 We recommend installing CheckM through [pip](https://pypi.python.org/pypi):
 
-`> pip install numpy`<br>
-`> pip install checkm-genome`
+`> sudo pip install numpy`<br>
+`> sudo pip install checkm-genome`
 
 This will install CheckM and all its dependencies. CheckM relies on a number of precalculated data files. To install these run:
 
-`> checkm data update`
+`> sudo checkm data update`
 
-This will prompt you for an installation directory for the required data files. You can update the data files in the future by re-running this command. That is it. CheckM is now ready.
+This will prompt you for an installation directory for the required data files. You can update the data files in the future by re-running this command. CheckM is now ready to run. For a list of CheckM commands type:
+
+`> checkm`
 
 If desired, you can also download the [latest release of CheckM](https://github.com/Ecogenomics/CheckM/archive/0.9.0.tar.gz) and install it manually. CheckM has the following dependencies:
 

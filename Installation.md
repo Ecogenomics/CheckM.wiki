@@ -18,7 +18,7 @@ This will prompt you for an installation directory for the required data files. 
 
 `> checkm`
 
-If desired, you can also download the [latest release of CheckM](https://github.com/Ecogenomics/CheckM/archive/0.9.0.tar.gz) and install it manually. CheckM makes use of the following Python libraries:
+If desired, you can also download the [latest release of CheckM](https://github.com/Ecogenomics/CheckM/releases) and install it manually. CheckM makes use of the following Python libraries:
 
 * python >= 2.7 and < 3.0
 * numpy >= 1.8.0

@@ -7,8 +7,8 @@ CheckM requires the following programs to be on the system path:
 
 We recommend installing CheckM through [pip](https://pypi.python.org/pypi):
 
-`> sudo pip install numpy`<br> or
-`> sudo apt-get install python-numpy python-scipy python-matplotlib`
+`> sudo pip install numpy`<br>
+  or `> sudo apt-get install python-numpy python-scipy python-matplotlib` <br>
 `> sudo pip install checkm-genome`
 
 This will install CheckM and all other required Python libraries. CheckM relies on a number of precalculated data files. To install these run:

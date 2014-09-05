@@ -1,19 +1,24 @@
 ## How to install CheckM
 
+CheckM requires the following programs to be on the system path:
+* [HMMER](http://hmmer.janelia.org/) (>3.0)
+* [prodigal](http://prodigal.ornl.gov/) (>
+* [pplacer](http://matsen.fhcrc.org/pplacer/)
+
 We recommend installing CheckM through [pip](https://pypi.python.org/pypi):
 
 `> sudo pip install numpy`<br>
 `> sudo pip install checkm-genome`
 
-This will install CheckM and all its dependencies. CheckM relies on a number of precalculated data files. To install these run:
+This will install CheckM and all other required Python libraries. CheckM relies on a number of precalculated data files. To install these run:
 
 `> sudo checkm data update`
 
-This will prompt you for an installation directory for the required data files. You can update the data files in the future by re-running this command. CheckM is now ready to run. For a list of CheckM commands type:
+This will prompt you for an installation directory for the required data files. Make sure to specify an **absolute path**. You can update the data files in the future by re-running this command. CheckM is now ready to run. For a list of CheckM commands type:
 
 `> checkm`
 
-If desired, you can also download the [latest release of CheckM](https://github.com/Ecogenomics/CheckM/archive/0.9.0.tar.gz) and install it manually. CheckM has the following dependencies:
+If desired, you can also download the [latest release of CheckM](https://github.com/Ecogenomics/CheckM/archive/0.9.0.tar.gz) and install it manually. CheckM makes use of the following Python libraries:
 
 * python >= 2.7 and < 3.0
 * numpy >= 1.8.0
@@ -25,6 +30,10 @@ If desired, you can also download the [latest release of CheckM](https://github.
 
 ## Unit tests
 
-If you wish to test your installation, you can run CheckM's unit tests. This isn't strictly necessary and is primarily meant for development purposes. However, some system administrators may find this useful. You can run the unit tests as follows:
+If you wish to test your installation, you can run CheckM's unit tests. This isn't necessary and is primarily meant for development purposes. However, some system administrators may find this useful. A general test of CheckM which will verify all 3rd party dependencies can be run using:
 
-`> `
+`> sudo checkm test`
+
+This runs the E.coli K12-W3310 genome through the standard CheckM pipeline and verifies the resulting output files. 
+
+Additional unit tests are provided in the `test` directory. These are designed to aid in development and make use of [nose](https://nose.readthedocs.org/en/latest/).

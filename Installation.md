@@ -1,3 +1,7 @@
+## System requirements
+
+CheckM is designed to run on a high-end system running Linux. The limiting requirement for CheckM is memory. It will not work well on machines with less than 32GB of memory.
+
 ## How to install CheckM
 
 CheckM requires the following programs to be on the system path:

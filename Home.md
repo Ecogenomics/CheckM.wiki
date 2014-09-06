@@ -9,9 +9,9 @@
 * [Known Issues](https://github.com/Ecogenomics/CheckM/wiki/Bugs-and-Feature-Requests#known-issues) - Are there any known issues?
 
 # Installation
-* [System requirements](https://github.com/Ecogenomics/CheckM/wiki/Installation#system-requirements) - What sort of computer is required to run CheckM?
+* [System Requirements](https://github.com/Ecogenomics/CheckM/wiki/Installation#system-requirements) - What sort of computer is required to run CheckM?
 * [Installation](https://github.com/Ecogenomics/CheckM/wiki/Installation#how-to-install-checkm) - How can I install CheckM?
-* [Unit tests](https://github.com/Ecogenomics/CheckM/wiki/Installation#unit-tests) - How can I test my CheckM installation?
+* [Unit Tests](https://github.com/Ecogenomics/CheckM/wiki/Installation#unit-tests) - How can I test my CheckM installation?
 
 # Quick Start
 * [Typical Workflow](https://github.com/Ecogenomics/CheckM/wiki/Quick-Start#typical-workflow) - What is the typical workflow for CheckM?

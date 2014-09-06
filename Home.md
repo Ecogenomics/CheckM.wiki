@@ -21,8 +21,8 @@
 * [[Overview]] - list of all CheckM features
 
 # Workflow Overview
-* [Lineage-specific Workflow](https://github.com/Ecogenomics/CheckM/wiki/Workflows#lineage-specific-workflow) - genome quality estimates with lineage-specific markers
-* [Taxonomic-specific Workflow](https://github.com/Ecogenomics/CheckM/wiki/Workflows#taxonomic-specific-workflow) - genome quality estimates with taxonomic-specific markers
+* [Lineage-specific Workflow](https://github.com/Ecogenomics/CheckM/wiki/Workflows#lineage-specific-workflow) - quality estimates with lineage-specific markers
+* [Taxonomic-specific Workflow](https://github.com/Ecogenomics/CheckM/wiki/Workflows#taxonomic-specific-workflow) - quality estimates with taxonomic-specific markers
 * [Using Custom Marker Genes](https://github.com/Ecogenomics/CheckM/wiki/Workflows#using-custom-marker-genes) - genome quality estimates with custom markers
 
 # Genome Quality Commands

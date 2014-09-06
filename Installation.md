@@ -36,8 +36,8 @@ If desired, you can also download the [latest release of CheckM](https://github.
 
 If you wish to test your installation, you can run CheckM's unit tests. This isn't necessary and is primarily meant for development purposes. However, some system administrators may find this useful. A general test of CheckM which will verify all 3rd party dependencies can be run using:
 
-`> sudo checkm test`
+`> checkm test ~/checkm_test_results`
 
-This runs the E.coli K12-W3310 genome through the standard CheckM pipeline and verifies the resulting output files. 
+This runs the E.coli K12-W3310 genome through the standard CheckM pipeline and verifies the resulting output files. The output directory can be removed once the test has run.
 
 Additional unit tests are provided in the `test` directory. These are designed to aid in development and make use of [nose](https://nose.readthedocs.org/en/latest/).

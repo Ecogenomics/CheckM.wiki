@@ -1,4 +1,4 @@
-CheckM is executed from the command line and consists of a series of commands in order to support a number of different analyses and workflows. These commands are organized into several related groups:
+CheckM is executed from the command line and consists of a series of commands in order to support a number of different analyses and workflows. These commands are organized into several related groups. The two most common workflows are to assess genomes using either _lineage-specific_ or _taxonomic-specific_ marker sets.
 
 _Lineage-specific marker set_
 * tree: place bins in the reference genome tree

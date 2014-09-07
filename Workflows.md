@@ -29,7 +29,7 @@ The `taxon_list` command produces a table indicating all taxa for which a marker
 
 `> checkm taxon_list --rank phylum`
 
-The `taxon_set` command is used to produce a marker set for a specific taxon:
+The `taxon_set` command is used to produce marker sets for a specific taxon:
 
 `> checkm taxon_list phylum Cyanobacteria cyanobacteria.ms`
 
@@ -46,4 +46,4 @@ CheckM supports using custom marker genes for assessing genome completeness and 
 > checkm qa <custom HMM file> <output folder>
 ```
 
-This HMM file is passed to the `analyze` command in order to identify marker genes and estimate the completeness and contamination of each genome bin. Finally, the `qa` command can be used to produce different tables summarizing the quality of each genome bin.
+This HMM file is passed to the `analyze` command in order to identify marker genes and estimate the completeness and contamination of each genome bin. Finally, the `qa` command can be used to produce different tables summarizing the quality of each genome bin. 

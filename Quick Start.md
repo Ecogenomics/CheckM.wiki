@@ -8,7 +8,7 @@ For a full list of options, run `checkm lineage_wf`. To speed up processing, use
 
 ## Example Usage
 
-Assume you have putative genomes in the directory `/home/donovan/bins` with `fa` as a the file extension and want to store the CheckM results in `/home/donovan/checkm`. Simply run:
+Assume you have putative genomes in the directory `/home/donovan/bins` with `fa` as a the file extension and want to store the CheckM results in `/home/donovan/checkm`. To processes these genomes with 8 threads, simply run:
 
 `> checkm lineage_wf -t 8 -x fa /home/donovan/bins /home/donovan/checkm`
 

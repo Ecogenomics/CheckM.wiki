@@ -39,10 +39,10 @@ _Sequence subspace plots_
 * tetra_pca: PCA plot of tetranucleotide signatures
 
 _Bin exploration and modification:_
-* merge: identify bins with complementary sets of marker genes
-* outliers: identify outliers in bins relative to reference distributions
-* modify: modify sequences in a bin
 * unique: ensure no sequences are assigned to multiple bins
+* merge: identify bins with complementary sets of marker genes
+* outliers: [Experimental] identify outliers in bins relative to reference distributions
+* modify: [Experimental] modify sequences in a bin
 
 _Utility functions_
 * unbinned: identify unbinned sequences

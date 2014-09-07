@@ -4,8 +4,11 @@ CheckM works on a directory of genome bins in FASTA format. By default, CheckM a
 
 `> checkm lineage_wf <bin folder> <output folder>`
 
+For a full list of options, run `checkm lineage_wf`. To speed up processing, use the `-t` flag to specify the desired number of threads. 
+
 ## Example Usage
 
 Assume you have putative genomes in the directory `/home/donovan/bins` with `fa` as a the file extension and want to store the CheckM results in `/home/donovan/checkm`. Simply run:
 
-`> checkm lineage_wf -x fa /home/donovan/bins /home/donovan/checkm`
+`> checkm lineage_wf -t 8 -x fa /home/donovan/bins /home/donovan/checkm`
+

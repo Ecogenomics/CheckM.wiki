@@ -5,7 +5,7 @@ CheckM is designed to run on a high-end system running Linux. The limiting requi
 ## How to install CheckM
 
 CheckM requires the following programs to be on the system path:
-* [HMMER](http://hmmer.janelia.org/) (>3.0)
+* [HMMER](http://hmmer.janelia.org/) (>3.1b1)
 * [prodigal](http://prodigal.ornl.gov/) (>2.6)
 * [pplacer](http://matsen.fhcrc.org/pplacer/) (>1.1)
 

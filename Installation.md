@@ -30,7 +30,7 @@ If desired, you can also download the [latest release of CheckM](https://github.
 * matplotlib >= 1.3.1
 * pysam >= 0.7.4
 * dendropy >= 3.12.0
-* ScreamingBackpack >= 0.2.1
+* ScreamingBackpack >= 0.2.3
 
 ## Unit tests
 

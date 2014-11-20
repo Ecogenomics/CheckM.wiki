@@ -9,6 +9,9 @@
 * [Known Issues](https://github.com/Ecogenomics/CheckM/wiki/Bugs-and-Feature-Requests#known-issues) - Are there any known issues?
 
 # Installation
+
+The latest release of Checkm is v0.9.5 (Nov. 20, 2014).
+
 * [System Requirements](https://github.com/Ecogenomics/CheckM/wiki/Installation#system-requirements) - What sort of computer is required to run CheckM?
 * [Installation](https://github.com/Ecogenomics/CheckM/wiki/Installation#how-to-install-checkm) - How can I install CheckM?
 * [Unit Tests](https://github.com/Ecogenomics/CheckM/wiki/Installation#unit-tests) - How can I test my CheckM installation?

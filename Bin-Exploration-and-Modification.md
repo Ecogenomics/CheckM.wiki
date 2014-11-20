@@ -8,6 +8,11 @@ Identifies genome bins with complementary sets of marker genes. Merging such bin
 
 Example: `> checkm merge lineage.ms ./bins ./output`
 
+## bin_compare
+Produces a table indicating the similarity of genome bins produces by two alternative binning methods. This function assumes the same set of sequences was binned by each method. The output is a matrix indicating how binned sequences from the first method map to the genome bins produced by the second method. 
+
+Example: `> checkm bin_compare seqs.fna ./bins1 ./bins2 bin_comparison.tsv`
+
 ## outliers
 Produces a table indicating sequences within genome bins that are outliers in either GC, tetranucleotide (TD), or coding density (CD) space relative to the expected distribution of these genomic statistics. The expected distribution was pre-calculated from references genomes and the percentile used to identify outliers can be set with the `-d` flag (default=95). This command requires a file indicating the tetranucleotide signature of all sequences within the genome bins. This file can be creates with the `tetra` command.
 

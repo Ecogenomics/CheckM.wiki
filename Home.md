@@ -52,6 +52,7 @@
 # Bin Exploration and Modification
 * [unique](https://github.com/Ecogenomics/CheckM/wiki/Bin-Exploration-and-Modification#unique) - ensure no sequences are assigned to multiple bins
 * [merge](https://github.com/Ecogenomics/CheckM/wiki/Bin-Exploration-and-Modification#merge) - identify bins with complementary sets of marker genes
+* [bin_compare](https://github.com/Ecogenomics/CheckM/wiki/Bin-Exploration-and-Modification#bin_compare) - compare two sets of bins (e.g., from alternative binning methods)
 * [outliers](https://github.com/Ecogenomics/CheckM/wiki/Bin-Exploration-and-Modification#outliers) - identify outliers in bins relative to reference distributions
 * [modify](https://github.com/Ecogenomics/CheckM/wiki/Bin-Exploration-and-Modification#modify) - modify sequences in a bin
 
@@ -62,4 +63,3 @@
 * [profile](https://github.com/Ecogenomics/CheckM/wiki/Utility-Commands#profile) - calculate percentage of reads mapped to each bin
 * [join_tables](https://github.com/Ecogenomics/CheckM/wiki/Utility-Commands#join_tables) - join tab-separated value tables containing bin information
 * [ssu_finder](https://github.com/Ecogenomics/CheckM/wiki/Utility-Commands#ssu_finder) - identify SSU (16S/18S) rRNAs in sequences
-* [bin_compare](https://github.com/Ecogenomics/CheckM/wiki/Utility-Commands#bin_compare) - compare two sets of bins (e.g., from alternative binning methods)

@@ -4,7 +4,7 @@ CheckM works on a directory of genome bins in FASTA format. By default, CheckM a
 
 `> checkm lineage_wf <bin folder> <output folder>`
 
-For a full list of options, run `checkm lineage_wf`. To speed up processing, use the `-t` flag to specify the desired number of threads. 
+For a full list of options, run `checkm lineage_wf`. To speed up processing, use the `-t` flag to specify the desired number of threads. If you are on a machine with <40 GB of memory, the `--reduced_tree` flag can be used. This reduced the memory requirements to approximately 14 GB. 
 
 ## Example Usage
 

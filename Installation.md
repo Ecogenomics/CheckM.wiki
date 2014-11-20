@@ -18,7 +18,7 @@ This will install CheckM and all other required Python libraries. CheckM relies 
 
 `> sudo checkm data update`
 
-This will prompt you for an installation directory for the required data files. Make sure to specify an **absolute path**. You can update the data files in the future by re-running this command. CheckM is now ready to run. For a list of CheckM commands type:
+This will prompt you for an installation directory for the required data files. You can update the data files in the future by re-running this command. CheckM is now ready to run. For a list of CheckM commands type:
 
 `> checkm`
 

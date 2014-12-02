@@ -41,7 +41,7 @@ If you wish to test your installation, you can run CheckM's unit tests. This isn
 
 `> checkm test ~/checkm_test_results`
 
-**Note**: thisunit test is currently out-of-sync will some recent features. As such, it will fail during Step 3. However, this is sufficient to show that CheckM is install properly. The unit tests will be fixed in the next release.
+**Note**: this unit test is currently out-of-sync will some recent features. As such, it will fail during Step 3. However, this is sufficient to show that CheckM is install properly. The unit tests will be fixed in the next release.
 
 This runs the E.coli K12-W3310 genome through the standard CheckM pipeline and verifies the resulting output files. The output directory can be removed once the test has run.
 

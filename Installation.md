@@ -7,6 +7,7 @@ CheckM is designed to run on Linux. The limiting requirement for CheckM is memor
 CheckM requires the following programs to be on the system path:
 * [HMMER](http://hmmer.janelia.org/) (>=3.1b1)
 * [prodigal](http://prodigal.ornl.gov/) (>=2.6)
+** executable must be named <code>prodigal</code> and not <code>prodigal.linux</code>
 * [pplacer](http://matsen.fhcrc.org/pplacer/) (>=1.1)
 
 We recommend installing CheckM through [pip](https://pypi.python.org/pypi):

@@ -39,7 +39,7 @@ The latest release of CheckM is v0.9.6 (Dec. 2, 2014).
 
 # Reported Statistics
 
-* [qa](https://github.com/Ecogenomics/CheckM/wiki/Reported-Statistics#qa): description of statistics reported by [qa](https://github.com/Ecogenomics/CheckM/wiki/Genome-Quality-Commands#qa) command
+* [qa](https://github.com/Ecogenomics/CheckM/wiki/Reported-Statistics#qa) - description of statistics reported by [qa](https://github.com/Ecogenomics/CheckM/wiki/Genome-Quality-Commands#qa) command
 
 # Plots
 * [bin_qa_plot](https://github.com/Ecogenomics/CheckM/wiki/Plots#bin_qa_plot) - bar plot of bin completeness, contamination, and strain heterogeneity

@@ -28,10 +28,6 @@ The latest release of CheckM is v0.9.6 (Dec. 2, 2014).
 * [Taxonomic-specific Workflow](https://github.com/Ecogenomics/CheckM/wiki/Workflows#taxonomic-specific-workflow) - quality estimates with taxonomic-specific markers
 * [Using Custom Marker Genes](https://github.com/Ecogenomics/CheckM/wiki/Workflows#using-custom-marker-genes) - genome quality estimates with custom markers
 
-# Reported Statistics
-
-* [qa](https://github.com/Ecogenomics/CheckM/wiki/Reported-Statistics#qa): description of statistics reported by (https://github.com/Ecogenomics/CheckM/wiki/Genome-Quality-Commands#qa) command
-
 # Genome Quality Commands
 * [tree](https://github.com/Ecogenomics/CheckM/wiki/Genome-Quality-Commands#tree) - place bins in the reference genome tree
 * [tree_qa](https://github.com/Ecogenomics/CheckM/wiki/Genome-Quality-Commands#tree_qa) - assess phylogenetic markers found in each bin
@@ -40,6 +36,10 @@ The latest release of CheckM is v0.9.6 (Dec. 2, 2014).
 * [taxon_set](https://github.com/Ecogenomics/CheckM/wiki/Genome-Quality-Commands#taxon_set) - infer taxonomic-specific marker set
 * [analyze](https://github.com/Ecogenomics/CheckM/wiki/Genome-Quality-Commands#analyze) - identify marker genes in bins
 * [qa](https://github.com/Ecogenomics/CheckM/wiki/Genome-Quality-Commands#qa) - assess bins for contamination and completeness
+
+# Reported Statistics
+
+* [qa](https://github.com/Ecogenomics/CheckM/wiki/Reported-Statistics#qa): description of statistics reported by [qa](https://github.com/Ecogenomics/CheckM/wiki/Genome-Quality-Commands#qa) command
 
 # Plots
 * [bin_qa_plot](https://github.com/Ecogenomics/CheckM/wiki/Plots#bin_qa_plot) - bar plot of bin completeness, contamination, and strain heterogeneity

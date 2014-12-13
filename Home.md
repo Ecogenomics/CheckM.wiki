@@ -28,6 +28,10 @@ The latest release of CheckM is v0.9.6 (Dec. 2, 2014).
 * [Taxonomic-specific Workflow](https://github.com/Ecogenomics/CheckM/wiki/Workflows#taxonomic-specific-workflow) - quality estimates with taxonomic-specific markers
 * [Using Custom Marker Genes](https://github.com/Ecogenomics/CheckM/wiki/Workflows#using-custom-marker-genes) - genome quality estimates with custom markers
 
+# Reported Statistics
+
+* [qa](https://github.com/Ecogenomics/CheckM/wiki/Reported-Statistics#qa): description of statistics reported by (https://github.com/Ecogenomics/CheckM/wiki/Genome-Quality-Commands#qa) command
+
 # Genome Quality Commands
 * [tree](https://github.com/Ecogenomics/CheckM/wiki/Genome-Quality-Commands#tree) - place bins in the reference genome tree
 * [tree_qa](https://github.com/Ecogenomics/CheckM/wiki/Genome-Quality-Commands#tree_qa) - assess phylogenetic markers found in each bin

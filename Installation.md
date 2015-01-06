@@ -9,6 +9,7 @@ CheckM requires the following programs to be on the system path:
 * [prodigal](http://prodigal.ornl.gov/) (>=2.6)
   * executable must be named <code>prodigal</code> and not <code>prodigal.linux</code>
 * [pplacer](http://matsen.fhcrc.org/pplacer/) (>=1.1)
+** guppy, which is part of the pplacer package, must also be on your system path
 
 We recommend installing CheckM through [pip](https://pypi.python.org/pypi):
 

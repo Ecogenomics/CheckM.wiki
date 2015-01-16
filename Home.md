@@ -10,7 +10,7 @@
 
 # Installation
 
-The latest release of CheckM is v0.9.6 (Dec. 2, 2014).
+The latest release of CheckM is v0.9.7(Jan. 16, 2015).
 
 * [System Requirements](https://github.com/Ecogenomics/CheckM/wiki/Installation#system-requirements) - What sort of computer is required to run CheckM?
 * [Installation](https://github.com/Ecogenomics/CheckM/wiki/Installation#how-to-install-checkm) - How can I install CheckM?

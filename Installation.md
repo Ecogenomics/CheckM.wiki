@@ -36,6 +36,17 @@ If desired, you can also download the [latest release of CheckM](https://github.
 * dendropy >= 3.12.0
 * ScreamingBackpack >= 0.2.3
 
+## How to upgrade CheckM
+
+You can upgrade CheckM through [pip](https://pypi.python.org/pypi):
+
+`> sudo pip install checkm-genome --upgrade --no-deps`
+`> sudo checkm data update`
+
+If you have problems with the automatic update of the CheckM data, you can manually download it from the [ACE ftp](https://data.ace.uq.edu.au/public/CheckM_databases/) and decompress the tarball to a directory of your choice. The location of this directory can be set with:
+
+`checkm data setRoot <directory>`
+
 ## Unit tests
 
 If you wish to test your installation, you can run CheckM's unit tests. This isn't necessary and is primarily meant for development purposes. However, some system administrators may find this useful. A general test of CheckM which will verify all 3rd party dependencies can be run using:

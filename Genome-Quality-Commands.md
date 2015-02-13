@@ -141,7 +141,6 @@ _Optional parameters_:
   * 7. list of marker genes present multiple times on the same scaffold
     * _Useful for identifying true gene duplication events, gene calling errors, or an assembly errors. See note below._
   * 8. list indicating position of each marker genes within a bin
-  * 9. list of scaffold statistics: scaffold id, bin id, length, GC, ..., identified marker gene(s)
 * --individual_markers: treat marker as independent (i.e., ignore co-located set structure)
 * --skip_orf_correction: skip identification of ORF calling errors affecting marker genes
 * --aai_strain: amino acid identity (AAI) threshold used to identify strain heterogeneity

@@ -16,7 +16,7 @@ Provides a plot analogous to the gc_plot suitable for assessing the tetranucleot
 Produces a single figure combining the plots produced by gc_plot, coding_plot, and tetra_plot. This plot requires a file indicating the tetranucleotide signature of all sequences within the genome bins. This file can be creates with the `tetra` command.
  
 ## nx_plot
-Produces a plot indicating the Nx value of a genome bin for all values of x. This provides a more comprehensive view of the quality of an assembly than simply considering N50. 
+Produces a plot indicating the Nx value of a genome bin for all values of x. This provides a more comprehensive view of the quality of an assembly than simply considering [N50](http://en.wikipedia.org/wiki/N50_statistic). 
  
 ## len_plot
 Produce a plot of the cumulative sequence length of a genome bin with sequences organized from longest to smallest. This provides additional information regarding the quality of an assembled genome.

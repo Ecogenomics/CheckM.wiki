@@ -18,5 +18,4 @@ Assume you have putative genomes in the directory `/home/donovan/bins` with `fa`
 
 Or, to process files of called genes in amino acid space which have the extension <code>faa</code>, use:
 
-`> checkm lineage_wf -t 8 --genes -x faa <bin folder> <output folder>`
-
+`> checkm lineage_wf --genes -t 8 -x faa <bin folder> <output folder>`

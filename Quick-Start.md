@@ -1,6 +1,8 @@
 ## Typical Workflow
 
-CheckM works on a directory of genome bins in FASTA format. By default, CheckM assumes these files end with the extension `fna`, though this can be changed with the `–x` flag. CheckM consists of a series of commands in order to support a number of different analyses and workflows. If you are in a rush to get started, the standard workflow for CheckM is:
+CheckM works on a directory of genome bins in FASTA format. By default, CheckM assumes genomes consist of contigs/scaffolds in nucleotide space and that the files to process end with the extension `fna`. You can specify a different extension with the `–x` flag. CheckM calls genes internally using [prodigal](http://prodigal.ornl.gov/), taking care to identify genes with recoded stop codons. You can call genes externally and provide CheckM with FASTA files containing genes in amino acid space. To specify this, use the <code>--genes</code> flag. Again, you may need to change the extension CheckM looks for (e.g., <code>-x faa</code>).
+
+CheckM consists of a series of commands in order to support a number of different analyses and workflows. If you are in a rush to get started, the standard workflow for CheckM is:
 
 `> checkm lineage_wf <bin folder> <output folder>`
 

@@ -6,10 +6,6 @@ CheckM consists of a series of commands in order to support a number of differen
 
 `> checkm lineage_wf <bin folder> <output folder>`
 
-Or, to process files of called genes with the extension <code>faa</code>, use:
-
-`> checkm lineage_wf --genes -x faa <bin folder> <output folder>`
-
 For a full list of options, run `checkm lineage_wf`. To speed up processing, use the `-t` flag to specify the desired number of threads. If you are on a machine with <40 GB of memory, the `--reduced_tree` flag can be usedwhich reduced the memory requirements to approximately 14 GB.
 
 After performing a lineage or taxonomy (<code>checkm taxonomy_wf</code>) workflow, you can re-run the <code>qa</code> command to produce a number of different output tables and plots. The <code>qa</code> command requires a marker file to run. This file is produced during the workflow and is stored in the CheckM output directory specified (e.g. `lineage.ms` for <code>lineage_wf</code> or `<taxon name>.ms` for <code>taxonomy_wf</code>).
@@ -19,4 +15,8 @@ After performing a lineage or taxonomy (<code>checkm taxonomy_wf</code>) workflo
 Assume you have putative genomes in the directory `/home/donovan/bins` with `fa` as a the file extension and want to store the CheckM results in `/home/donovan/checkm`. To processes these genomes with 8 threads, simply run:
 
 `> checkm lineage_wf -t 8 -x fa /home/donovan/bins /home/donovan/checkm`
+
+Or, to process files of called genes in amino acid space which have the extension <code>faa</code>, use:
+
+`> checkm lineage_wf -t 8 --genes -x faa <bin folder> <output folder>`
 

@@ -7,6 +7,7 @@ CheckM consists of a series of commands in order to support a number of differen
 `> checkm lineage_wf <bin folder> <output folder>`
 
 Or, to process FASTA files of called genes with the extension <code>faa</code>, use:
+
 `> checkm lineage_wf --genes -x faa <bin folder> <output folder>`
 
 For a full list of options, run `checkm lineage_wf`. To speed up processing, use the `-t` flag to specify the desired number of threads. If you are on a machine with <40 GB of memory, the `--reduced_tree` flag can be usedwhich reduced the memory requirements to approximately 14 GB.

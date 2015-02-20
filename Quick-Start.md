@@ -6,7 +6,7 @@ CheckM consists of a series of commands in order to support a number of differen
 
 `> checkm lineage_wf <bin folder> <output folder>`
 
-Or, to process FASTA files of called genes with the extension <code>faa</code>, use:
+Or, to process files of called genes with the extension <code>faa</code>, use:
 
 `> checkm lineage_wf --genes -x faa <bin folder> <output folder>`
 

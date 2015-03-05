@@ -1,7 +1,7 @@
 ## qa
 
 * _bin id_: unique identifier of genome bin (derived from input fasta file)
-* _marker lineage_: indicates the taxonomic rank of the lineage-specific marker set used to estimated genome completeness, contamination, and strain heterogeneity. More detailed information about the placement of a genome within the reference genome tree can be obtained with the [tree_qa](https://github.com/Ecogenomics/CheckM/wiki/Genome-Quality-Commands#tree_qa) command.
+* _marker lineage_: indicates the taxonomic rank of the lineage-specific marker set used to estimated genome completeness, contamination, and strain heterogeneity. More detailed information about the placement of a genome within the reference genome tree can be obtained with the [tree_qa](https://github.com/Ecogenomics/CheckM/wiki/Genome-Quality-Commands#tree_qa) command. The UID indicates the branch within the reference tree used to infer the marker set applied to estimate the bins quality.
 * _# genomes_: number of reference genomes used to infer the lineage-specific marker set
 * _markers_: number of marker genes within the inferred lineage-specific marker set
 * _marker sets_: number of co-located marker sets within the inferred lineage-specific marker set

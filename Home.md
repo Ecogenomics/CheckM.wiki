@@ -3,7 +3,7 @@
 * [Citing](https://github.com/Ecogenomics/CheckM/wiki/Introduction#citing)  - How can I cite CheckM?
 * [Contact Information](https://github.com/Ecogenomics/CheckM/wiki/Introduction#contact-information)  - Who should I contact?
 * [Google Group](https://groups.google.com/forum/#!forum/supportm) - Post questions to the community!
-* [Contributors](https://github.com/Ecogenomics/CheckM/wiki/Introduction#contributors - People making CheckM better!
+* [Contributors](https://github.com/Ecogenomics/CheckM/wiki/Introduction#contributors) - People making CheckM better!
 
 # Bugs and Feature Requests
 * [Bug Report](https://github.com/Ecogenomics/CheckM/wiki/Bugs-and-Feature-Requests#bug-report) - How can I report a bug?

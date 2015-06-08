@@ -19,3 +19,9 @@ CheckM relies on several other software packages, we recommend also citing:
 CheckM is in active development and we are interested in discussing all potential applications of this software. Inquiries can be sent to Donovan Parks (donovan.parks [at] gmail.com). 
 
 Information on submitting bug reports is available [here](https://github.com/Ecogenomics/CheckM/wiki/Bugs-and-Feature-Requests#Bug-Report).
+
+## Contributors
+
+The following people have directly submitted enhancements to the CheckM code base or other substantial contributions:
+
+ * Hunter Cameron: https://github.com/Ecogenomics/CheckM/pull/31

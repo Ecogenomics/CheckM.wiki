@@ -139,7 +139,7 @@ _Optional parameters_:
   * 5. list of bin id, marker gene id, and called gene id for each identified marker gene
   * 6. list of marker genes present multiple times in a bin
   * 7. list of marker genes present multiple times on the same scaffold
-    * _Useful for identifying true gene duplication events, gene calling errors, or an assembly errors. See note below._
+    * _Useful for identifying true gene duplication events, gene calling errors, or assembly errors. See note below._
   * 8. list indicating position of each marker genes within a bin
   * 9. FASTA file of marker genes identified in each bin
 * --exclude_markers: file specifying markers to exclude from marker sets

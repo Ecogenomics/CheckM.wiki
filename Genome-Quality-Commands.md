@@ -141,6 +141,8 @@ _Optional parameters_:
   * 7. list of marker genes present multiple times on the same scaffold
     * _Useful for identifying true gene duplication events, gene calling errors, or an assembly errors. See note below._
   * 8. list indicating position of each marker genes within a bin
+  * 9. FASTA file of marker genes identified in each bin
+* --exclude_markers: file specifying markers to exclude from marker sets
 * --individual_markers: treat marker as independent (i.e., ignore co-located set structure)
 * --skip_orf_correction: skip identification of ORF calling errors affecting marker genes
 * --aai_strain: amino acid identity (AAI) threshold used to identify strain heterogeneity

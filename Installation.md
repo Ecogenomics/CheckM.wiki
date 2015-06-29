@@ -6,7 +6,7 @@ CheckM is designed to run on Linux. The limiting requirement for CheckM is memor
 
 CheckM requires the following programs to be on the system path:
 * [HMMER](http://hmmer.janelia.org/) (>=3.1b1)
-* [prodigal](http://prodigal.ornl.gov/) (>=2.6)
+* [prodigal](http://prodigal.ornl.gov/) (2.60 or >=2.6.1)
   * executable must be named <code>prodigal</code> and not <code>prodigal.linux</code>
 * [pplacer](http://matsen.fhcrc.org/pplacer/) (>=1.1)
   * guppy, which is part of the pplacer package, must also be on your system path
@@ -20,7 +20,7 @@ This will install CheckM and all other required Python libraries. CheckM relies 
 
 `> sudo checkm data update`
 
-This will prompt you for an installation directory for the required data files. You can update the data files in the future by re-running this command. If you are unable to automatically download these files (e.g., you are behind a proxy), the files can be manually downloaded from https://data.ace.uq.edu.au/public/CheckM_databases/checkm_data_v1.0.2.tar.gz. Decompress this file to an appropriate folder and run `checkm data setRoot <directory>` to inform CheckM of where the files have been placed.
+This will prompt you for an installation directory for the required data files. You can update the data files in the future by re-running this command. If you are unable to automatically download these files (e.g., you are behind a proxy), the files can be manually downloaded from https://data.ace.uq.edu.au/public/CheckM_databases/checkm_data_v1.0.3.tar.gz. Decompress this file to an appropriate folder and run `checkm data setRoot <directory>` to inform CheckM of where the files have been placed.
 
 CheckM is now ready to run. For a list of CheckM commands type:
 

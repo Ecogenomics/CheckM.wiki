@@ -6,7 +6,7 @@ Example: `> checkm unique ./bins`
 ## merge
 Identifies genome bins with complementary sets of marker genes. Merging such bins will result in a notable increase in completeness with only a marginal, or no, increase in contamination. Caution must be exercised before merging two bins. To identify complementary sets of marker genes, a common set of markers must be sought after in each bin. We generally consider both the bacterial and archaeal sets produced by the `taxon_set` command. It is entirely possible that two bins will have complementary sets of marker genes, but should not be merged. We have observed this situation many times. Additional information should be used to confirm the merging of bins. We only merge bins after verifying that they have similar genomic characteristics (e.g., GC, coverage) and are placed in similar locations within a reference genome tree. This information is available using the `qa` and `tree_qa` commands, respectively.
 
-Example: `> checkm merge lineage.ms ./bins ./output`
+Example: `> checkm merge bacteria.ms ./bins ./output`
 
 ## bin_compare
 Produces a table indicating the similarity of genome bins produces by two alternative binning methods. This function assumes the same set of sequences was binned by each method. The output is a matrix indicating how binned sequences from the first method map to the genome bins produced by the second method. 

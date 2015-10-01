@@ -121,7 +121,7 @@ _Optional parameters_:
 * -o, --out_format: specifies desired output (1-5)
   * 1. summary of bin completeness, contamination, and strain heterogeneity
     * Bin Id: bin identifier derived from input fasta file
-    * Marker lineage: indicates lineage used for inferring marker set
+    * Marker lineage: indicates lineage used for inferring marker set (a precise indication of where a bin was placed in CheckM's reference tree can be obtained with the _tree_qa_ command)
     * # genomes: number of reference genomes used to infer marker set
     * # markers: number of inferred marker genes
     * # marker sets: number of inferred co-located marker sets

@@ -32,7 +32,7 @@ If desired, you can also download the [latest release of CheckM](https://github.
 * numpy >= 1.8.0
 * scipy >= 0.9.0
 * matplotlib >= 1.3.1
-* pysam >= 0.8.0
+* pysam >= 0.8.3
 * dendropy >= 4.0.0
 * ScreamingBackpack >= 0.2.3
 

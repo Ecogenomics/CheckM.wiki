@@ -16,6 +16,7 @@ _Optional parameters_:
 * -g, --genes: bins contain genes as amino acids instead of nucleotide contigs
 * -x, --extension: extension of bins (other files in folder are ignored)
 * -t, --threads: number of threads
+* --pplacer_threads: number of threads used by pplacer (memory usage increases linearly with additional threads)
 * -q, --quiet: suppress console output
 
 # tree_qa

@@ -12,7 +12,7 @@ After performing a lineage or taxonomy (<code>checkm taxonomy_wf</code>) workflo
 
 ## Example Usage
 
-Assume you have putative genomes in the directory `/home/donovan/bins` with `fa` as a the file extension and want to store the CheckM results in `/home/donovan/checkm`. To processes these genomes with 8 threads, simply run:
+Assume you have putative genomes in the directory `/home/donovan/bins` with `fa` as the file extension and want to store the CheckM results in `/home/donovan/checkm`. To processes these genomes with 8 threads, simply run:
 
 `> checkm lineage_wf -t 8 -x fa /home/donovan/bins /home/donovan/checkm`
 

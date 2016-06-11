@@ -31,9 +31,10 @@ The `taxon_list` command produces a table indicating all taxa for which a marker
 
 The `taxon_set` command is used to produce marker sets for a specific taxon:
 
-`> checkm taxon_list phylum Cyanobacteria cyanobacteria.ms`
+`> checkm taxon_set phylum Cyanobacteria cyanobacteria.ms`
 
-This marker file produced by the `taxon_list` command is passed to the `analyze` command in order to identify marker genes within each genome bin and estimate its completeness and contamination. All putative genomes to be analyzed must reside in a single `bins` directory. CheckM assumes genome bins are in FASTA format with the extension ‘fna’, though this can be changed with the `–x` flag. Finally, the `qa` command can be used to produce different tables summarizing the quality of each genome bin.
+The marker file produced by the `taxon_set` command is passed to the `analyze` command in order to identify marker genes within each genome bin and estimate completeness and contamination. All putative genomes to be analyzed must reside in a single `bins` directory. CheckM assumes genomes are in FASTA format with the extension ‘fna’, though this can be changed with the `–x` flag. Finally, the `qa` command can be used to produce different tables summarizing the quality of each genome bin.
+
 For convenience, the above workflow can be executed in a single step:
 
 `> checkm taxonomy_wf <rank> <taxon> <bin folder> <output folder>`

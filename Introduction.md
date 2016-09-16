@@ -12,7 +12,7 @@ CheckM relies on several other software packages, we recommend also citing:
 
 * [pplacer](http://matsen.fhcrc.org/pplacer/): Matsen FA, Kodner RB, Armbrust EV. 2010. pplacer: linear time maximum-likelihood and Bayesian phylogenetic placement of sequences onto a fixed reference tree. BMC Bioinformatics 11: doi:10.1186/1471-2105-11-538.
 * [prodigal](http://prodigal.ornl.gov/): Hyatt D, Locascio PF, Hauser LJ, Uberbacher EC. 2012. Gene and translation initiation site prediction in metagenomic sequences. Bioinformatics 28: 2223–2230.
-* [HMMER](http://hmmer.janelia.org/): http://hmmer.janelia.org/
+* [HMMER](http://hmmer.org/): http://hmmer.org/
 
 ## Contact Information
 

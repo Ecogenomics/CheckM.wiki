@@ -12,7 +12,7 @@ CheckM requires the following programs to be [added to your system path](http://
   * guppy, which is part of the pplacer package, must also be on your system path
   * pplacer binaries can be found on the [pplacer GitHub](https://github.com/matsen/pplacer/releases/tag/v1.1.alpha17) page
 
-We recommend installing CheckM through [pip](https://pypi.python.org/pypi):
+CheckM is a Python 2.x program and we recommend installing it through [pip](https://pypi.python.org/pypi):
 
 `> sudo pip install numpy`<br>
 `> sudo pip install checkm-genome`

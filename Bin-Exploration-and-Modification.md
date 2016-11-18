@@ -16,7 +16,7 @@ Example: `> checkm bin_compare seqs.fna ./bins1 ./bins2 bin_comparison.tsv`
 ## outliers
 Produces a table indicating sequences within genome bins that are outliers in either GC, tetranucleotide (TD), or coding density (CD) space relative to the expected distribution of these genomic statistics. The expected distribution was pre-calculated from references genomes and the percentile used to identify outliers can be set with the `-d` flag (default=95). This command requires a file indicating the tetranucleotide signature of all sequences within the genome bins. This file can be creates with the `tetra` command.
 
-Example: `> checkm outliers ./bins tetra.tsv outliers.tsv`
+Example: `> checkm outliers ./output ./bins tetra.tsv outliers.tsv`
 
 ## modify
 This is an experimental command that allows sequences to be added or removed from a genome bin. It is also compatible with the `outliers` function which allows all sequences within a putative genome identified as an outlier to be removed. Caution is warranted here as we have not explored the rate at which sequences identified as outliers do not belong in a genome bin. 

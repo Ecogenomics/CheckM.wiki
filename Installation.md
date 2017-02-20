@@ -5,7 +5,7 @@ CheckM is designed to run on Linux. The limiting requirement for CheckM is memor
 ## How to install CheckM
 
 CheckM requires the following programs to be [added to your system path](http://unix.stackexchange.com/questions/26047/how-to-correctly-add-a-path-to-path):
-* [HMMER](http://hmmer.janelia.org/) (>=3.1b1)
+* [HMMER](http://hmmer.org/) (>=3.1b1)
 * [prodigal](http://prodigal.ornl.gov/) (2.60 or >=2.6.1)
   * executable must be named <code>prodigal</code> and not <code>prodigal.linux</code>
 * [pplacer](http://matsen.fhcrc.org/pplacer/) (>=1.1)

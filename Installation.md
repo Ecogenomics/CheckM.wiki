@@ -17,7 +17,9 @@ CheckM is a Python 2.x program and we recommend installing it through [pip](http
 `> sudo pip install numpy`<br>
 `> sudo pip install checkm-genome`
 
-This will install CheckM and all other required Python libraries. CheckM relies on a number of precalculated data files. To install these run:
+This will install CheckM and all other required Python libraries. 
+
+CheckM relies on a number of precalculated data files. To install these run:
 
 `> sudo checkm data update`
 

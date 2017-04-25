@@ -1,3 +1,7 @@
+## Processing Large Numbers of Genomes
+
+If you plan to process a large number of genomes, you may wish to break these into smaller batches. On a 64GB machine running a 1000 genomes at a time with 40 threads works well. Exceeding the available memory of your machine will cause CheckM to use swap space (as per any program) which will substantially increase the time to process genomes.
+
 ## Report Bug
 
 When submitting a bug please provide as much information as possible and, if feasible, a simplified version of the data set which is causing the issue. The more information you provide the quicker we will be able to resolve the issue. The preferred method for reporting bugs is through [GitHub](https://github.com/Ecogenomics/CheckM/issues). However, bug reports can also be submitted to Donovan Parks (donovan.parks [at] gmail.com). 

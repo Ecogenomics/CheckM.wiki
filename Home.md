@@ -6,7 +6,7 @@
 * [Contributors](https://github.com/Ecogenomics/CheckM/wiki/Introduction#contributors) - People making CheckM better!
 
 # Bugs and Feature Requests
-* [Processing Large Numbers of Genomes](https://github.com/Ecogenomics/CheckM/wiki/Bugs-and-Feature-Requests#processing-large-numbers-of-genomes) - Process them in batches!
+* [Processing Large Numbers of Genomes](https://github.com/Ecogenomics/CheckM/wiki/Bugs-and-Feature-Requests#processing-large-numbers-of-genomes) - Process in batches!
 * [Bug Report](https://github.com/Ecogenomics/CheckM/wiki/Bugs-and-Feature-Requests#bug-report) - How can I report a bug?
 * [Feature Requests](https://github.com/Ecogenomics/CheckM/wiki/Bugs-and-Feature-Requests#feature-requests) - How can I request a new feature?
 * [Known Issues](https://github.com/Ecogenomics/CheckM/wiki/Bugs-and-Feature-Requests#known-issues) - Are there any known issues?

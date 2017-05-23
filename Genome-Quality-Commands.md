@@ -120,7 +120,7 @@ _Required parameters_:
 
 _Optional parameters_:
 * -o, --out_format: specifies desired output (1-5)
-  * 1. summary of bin completeness, contamination, and strain heterogeneity
+1. summary of bin completeness, contamination, and strain heterogeneity
     * Bin Id: bin identifier derived from input fasta file
     * Marker lineage: indicates lineage used for inferring marker set (a precise indication of where a bin was placed in CheckM's reference tree can be obtained with the _tree_qa_ command)
     * # genomes: number of reference genomes used to infer marker set
@@ -130,19 +130,19 @@ _Optional parameters_:
     * Completeness: estimated completeness
     * Contamination: estimated contamination
     * Strain heterogeneity: estimated strain heterogeneity
-  * 2. extended summary of bin quality (includes GC, genome size, coding density, ...)
-  * 3. summary of bin quality for increasingly basal lineage-specific marker sets
+2. extended summary of bin quality (includes GC, genome size, coding density, ...)
+3. summary of bin quality for increasingly basal lineage-specific marker sets
     * Node Id: unique id of internal node in genome tree from which lineage-specific markers were inferred
-  * 4. list of marker genes for each bin along with the number of times each marker was identified
+4. list of marker genes for each bin along with the number of times each marker was identified
     * Node Id: unique id of internal node in genome tree from which lineage-specific markers were inferred
     * Marker lineage: indicates lineage used for inferring marker set
     * _Useful for identifying lineage-specific gene loss or duplication_
-  * 5. list of bin id, marker gene id, and called gene id for each identified marker gene
-  * 6. list of marker genes present multiple times in a bin
-  * 7. list of marker genes present multiple times on the same scaffold
+5. list of bin id, marker gene id, and called gene id for each identified marker gene
+6. list of marker genes present multiple times in a bin
+7. list of marker genes present multiple times on the same scaffold
     * _Useful for identifying true gene duplication events, gene calling errors, or assembly errors. See note below._
-  * 8. list indicating position of each marker genes within a bin
-  * 9. FASTA file of marker genes identified in each bin
+8. list indicating position of each marker genes within a bin
+9. FASTA file of marker genes identified in each bin
 * --exclude_markers: file specifying markers to exclude from marker sets
 * --individual_markers: treat marker as independent (i.e., ignore co-located set structure)
 * --skip_orf_correction: skip identification of ORF calling errors affecting marker genes

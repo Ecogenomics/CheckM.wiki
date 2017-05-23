@@ -119,13 +119,13 @@ _Required parameters_:
 * analyze_folder: folder specified during `analyze` command
 
 _Optional parameters_:
-* -o, --out_format: specifies desired output (1-5)
+* -o, --out_format: specifies desired output (1-9)
 1. summary of bin completeness, contamination, and strain heterogeneity
     * Bin Id: bin identifier derived from input fasta file
     * Marker lineage: indicates lineage used for inferring marker set (a precise indication of where a bin was placed in CheckM's reference tree can be obtained with the _tree_qa_ command)
-    * # genomes: number of reference genomes used to infer marker set
-    * # markers: number of inferred marker genes
-    * # marker sets: number of inferred co-located marker sets
+    * No. genomes: number of reference genomes used to infer marker set
+    * No. markers: number of inferred marker genes
+    * No. marker sets: number of inferred co-located marker sets
     * 0-5+: number of times each marker gene is identified
     * Completeness: estimated completeness
     * Contamination: estimated contamination

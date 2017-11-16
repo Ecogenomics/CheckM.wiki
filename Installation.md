@@ -61,3 +61,7 @@ If you wish to test your installation, you can run CheckM's unit tests. This isn
 This runs the E.coli K12-W3310 genome through the standard CheckM pipeline and verifies the resulting output files. The output directory can be removed once the test has run.
 
 Additional unit tests are provided in the `test` directory. These are designed to aid in development and make use of [nose](https://nose.readthedocs.org/en/latest/).
+
+## Web version through KBase
+
+The [CheckM lineage workflow](https://narrative.kbase.us/#catalog/apps/kb_Msuite/run_checkM_lineage_wf) is available at [KBase](https://kbase.us/) for those looking for a web-based solution.

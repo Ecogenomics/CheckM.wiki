@@ -19,7 +19,7 @@ The latest release of CheckM is v1.0.7 (Sept. 2, 2016).
 * [Installation](https://github.com/Ecogenomics/CheckM/wiki/Installation#how-to-install-checkm) - How can I install CheckM?
 * [Upgrade](https://github.com/Ecogenomics/CheckM/wiki/Installation#how-to-upgrade-checkm) - How can I upgrade CheckM to the latest release?
 * [Unit Tests](https://github.com/Ecogenomics/CheckM/wiki/Installation#unit-tests) - How can I test my CheckM installation?
-* [KBase](https://github.com/Ecogenomics/CheckM/wiki/Installation#web-version-through-kbase) - CheckM is available through KBase!
+* [KBase](https://github.com/Ecogenomics/CheckM/wiki/Installation#web-version-through-kbase) - CheckM is available online through KBase!
 
 # Quick Start
 * [Typical Workflow](https://github.com/Ecogenomics/CheckM/wiki/Quick-Start#typical-workflow) - What is the typical workflow for CheckM?

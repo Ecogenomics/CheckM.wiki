@@ -16,7 +16,7 @@ Produces tetranucleotide signatures for all sequences within a FASTA file. Tetra
 Example: `> checkm tetra seqs.fna tetra.tsv`
 
 ## profile
-Produces a table indicating the percentage of reads which map to each genome bin. This information is also used to determine the percentage of each genome bin relative to all genome bins under consideration. This is a useful indication of the relative percentage of different populations within a community when the majority of populations are represented by a genome bin. This command requires a file indicating the coverage profile of all sequences within the genome bins. This file can be creates with the `coverage` command described above.
+Produces a table indicating the percentage of reads **mapped** to an assembly which are assigned to each genome bin. This information is also used to determine the percentage of each genome bin relative to all genome bins under consideration. This is a useful indication of the relative percentage of different populations within a community when the majority of populations are represented by a genome bin and the majority of reads map to the assembly. If the majority of reads do not map to the assembly, these results will not be a reliably indication the relative proportion of different populations. This command requires a file indicating the coverage profile of all sequences within the genome bins. This file can be creates with the `coverage` command described above.
 
 Example: `> checkm profile coverage.tsv`
 

@@ -21,7 +21,7 @@ CheckM is a Python 2.x program and we recommend installing it through [pip](http
 
 This will install CheckM and all other required Python libraries. 
 
-CheckM relies on a number of precalculated data files which can be downloaded from https://data.ace.uq.edu.au/public/CheckM_databases/. Decompress the file to an appropriate folder and run `checkm data setRoot <data_directory>` to inform CheckM of where the files have been placed.
+CheckM relies on a number of precalculated data files which can be downloaded from https://data.ace.uq.edu.au/public/CheckM_databases/. Decompress the file to an appropriate folder and run `checkm data setRoot` to inform CheckM of where the files have been placed.
 
 CheckM is now ready to run. For a list of CheckM commands type:
 
@@ -45,7 +45,7 @@ You can upgrade CheckM through [pip](https://pypi.python.org/pypi):
 
 If you have problems with the automatic update of the CheckM data, you can manually download it from the [ACE ftp](https://data.ace.uq.edu.au/public/CheckM_databases/) and decompress the tarball to a directory of your choice. The location of this directory can be set with:
 
-`checkm data setRoot <directory>`
+`checkm data setRoot`
 
 ## Unit tests
 

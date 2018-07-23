@@ -10,7 +10,7 @@ CheckM requires the following programs to be [added to your system path](http://
 * [HMMER](http://hmmer.org/) (>=3.1b1)
 * [prodigal](https://github.com/hyattpd/Prodigal) (2.60 or >=2.6.1)
   * executable must be named <code>prodigal</code> and not <code>prodigal.linux</code>
-* [pplacer](http://matsen.fhcrc.org/pplacer/) (>=1.1)
+* [pplacer](https://matsen.github.io/pplacer/) (>=1.1)
   * guppy, which is part of the pplacer package, must also be on your system path
   * pplacer binaries can be found on the [pplacer GitHub](https://github.com/matsen/pplacer/releases/tag/v1.1.alpha17) page
 

@@ -104,7 +104,7 @@ _Optional parameters_:
 * -q, --quiet: suppress console output
 
 _Outputs_:
- * called gene files are placed in `./<output folder>/bins/<bin id>/prodigal.*`
+ * called gene files are placed in `./<output folder>/bins/<bin id>/genes.*`
  * HMMER result files are placed in `./<output folder>/bins/<bin id>/hmmer.*`
 
 # qa

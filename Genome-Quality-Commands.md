@@ -12,7 +12,7 @@ _Required parameters_:
 _Optional parameters_:
 * -r, --reduced_tree: use reduced tree for determining lineage of each bin (suitable for 16 GB machines)
 * --ali: generate HMMER alignment file for each bin in `./<output folder>/bins/<bin id>/hmmer.tree.ali.txt`
-* --nt: generate nucleotide gene sequences for each bin in `./<output folder>/bins/<bin id>/prodigal.fna`
+* --nt: generate nucleotide gene sequences for each bin in `./<output folder>/bins/<bin id>/genes.fna`
 * -g, --genes: bins contain genes as amino acids instead of nucleotide contigs
 * -x, --extension: extension of bins (other files in folder are ignored)
 * -t, --threads: number of threads

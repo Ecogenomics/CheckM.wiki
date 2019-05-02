@@ -8,7 +8,7 @@
 * _0-5+_: number of times each marker gene is identified
 * _completeness_: estimated completeness of genome as determined from the presence/absence of marker genes and the expected collocalization of these genes (see Methods in the [PeerJ preprint](https://peerj.com/preprints/554/) for details)
 * _contamination_: estimated contamination of genome as determined by the presence of multi-copy marker genes and the expected collocalization of these genes (see Methods in the [PeerJ preprint](https://peerj.com/preprints/554/) for details)
-* _strain heterogeneity_: estimated strain heterogeneity as determined from the number of multi-copy marker which exceed a specified amino acid identity threshold (see Methods in the [PeerJ preprint](https://peerj.com/preprints/554/) for details)
+* _strain heterogeneity_: estimated strain heterogeneity as determined from the number of multi-copy marker pairs which exceed a specified amino acid identity threshold (default = 90%). High strain heterogeneity suggests the majority of reported contamination is from one or more closely related organisms (i.e. potentially the same species), while low strain heterogeneity suggests the majority of contamination is from more phylogenetically diverse sources (see Methods in the [CheckM manuscript](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4484387/) for more details).
 * _genome size_: number of nucleotides (including unknowns specified by N's) in the genome
 * _# ambiguous bases_: number of ambiguous (N's) bases in the genome
 * _# scaffolds_: number of scaffolds within the genome

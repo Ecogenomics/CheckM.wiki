@@ -17,6 +17,7 @@ CheckM requires the following programs to be [added to your system path](http://
 CheckM is a Python 2.x program and we recommend installing it through [pip](https://pypi.python.org/pypi):
 
 `> sudo pip install numpy`<br>
+`> sudo pip install pysam`<br>
 `> sudo pip install checkm-genome`
 
 This will install CheckM and all other required Python libraries.

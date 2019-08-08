@@ -23,6 +23,7 @@ CheckM is a Python 2.x program and we recommend installing it through [pip](http
 This will install CheckM and all other required Python libraries.
 
 CheckM relies on a number of precalculated data files which can be downloaded from https://data.ace.uq.edu.au/public/CheckM_databases/. Decompress the file to an appropriate folder and run the following to inform CheckM of where the files have been placed:
+
 `> checkm data setRoot <checkm_data_dir>` 
 
 If you use Bioconda, you may find these [instructions](https://hackmd.io/cMQgeGF6TOuuLJvCjQyo0Q) useful.

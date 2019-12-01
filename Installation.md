@@ -14,11 +14,11 @@ CheckM requires the following programs to be [added to your system path](http://
   * guppy, which is part of the pplacer package, must also be on your system path
   * pplacer binaries can be found on the [pplacer GitHub](https://github.com/matsen/pplacer/releases/tag/v1.1.alpha17) page
 
-CheckM is a Python 2.x program and we recommend installing it through [pip](https://pypi.python.org/pypi):
+CheckM >=1.1.0 is a Python 3.x program and we recommend installing it through [pip](https://pypi.python.org/pypi):
 
-`> sudo pip install numpy`<br>
-`> sudo pip install pysam`<br>
-`> sudo pip install checkm-genome`
+`> pip3 install numpy`<br>
+`> pip3 install pysam`<br>
+`> pip3 install checkm-genome`
 
 This will install CheckM and all other required Python libraries.
 
@@ -34,19 +34,19 @@ CheckM is now ready to run. For a list of CheckM commands type:
 
 If desired, you can also download the [latest release of CheckM](https://github.com/Ecogenomics/CheckM/releases) and install it manually. CheckM makes use of the following Python libraries:
 
-* python >= 2.7 and < 3.0
-* numpy >= 1.8.0
-* scipy >= 0.9.0
-* matplotlib >= 1.3.1
-* pysam >= 0.8.3
-* dendropy >= 4.0.0
+* python >= 3.6
+* numpy >= 1.13.1
+* scipy >= 0.19.1
+* matplotlib >= 2.1.0
+* pysam >= 0.12.0.1
+* dendropy >= 4.4.0
 
 ## How to upgrade CheckM
 
 You can upgrade CheckM through [pip](https://pypi.python.org/pypi):
 
-`> sudo pip install checkm-genome --upgrade --no-deps`<br>
-`> sudo checkm data update`
+`> pip3 install checkm-genome --upgrade --no-deps`<br>
+`> checkm data update`
 
 If you have problems with the automatic update of the CheckM data, you can manually download it from the [ACE ftp](https://data.ace.uq.edu.au/public/CheckM_databases/) and decompress the tarball to a directory of your choice. The location of this directory can be set with:
 

@@ -46,11 +46,8 @@ If desired, you can also download the [latest release of CheckM](https://github.
 You can upgrade CheckM through [pip](https://pypi.python.org/pypi):
 
 `> pip3 install checkm-genome --upgrade --no-deps`<br>
-`> checkm data update`
 
-If you have problems with the automatic update of the CheckM data, you can manually download it from the [ACE ftp](https://data.ace.uq.edu.au/public/CheckM_databases/) and decompress the tarball to a directory of your choice. The location of this directory can be set with:
-
-`checkm data setRoot`
+The CheckM reference database is not expected to change until CheckM v2.
 
 ## Unit tests
 

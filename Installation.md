@@ -17,6 +17,7 @@ CheckM requires the following programs to be [added to your system path](http://
 CheckM >=1.1.0 is a Python 3.x program and we recommend installing it through [pip](https://pypi.python.org/pypi):
 
 `> pip3 install numpy`<br>
+`> pip3 install matplotlib`<br>
 `> pip3 install pysam`<br>
 `> pip3 install checkm-genome`
 

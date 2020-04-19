@@ -6,7 +6,7 @@ Place bins in the reference genome tree.
 ```
 
 _Required parameters_:
-* bin_folder: folder containing bins (fasta format)
+* bin_folder: folder containing bins (FASTA format)
 * out_folder: folder to write output files
 
 _Optional parameters_:
@@ -92,7 +92,7 @@ Identify marker genes in bins.
 
 _Required parameters_:
 * marker_file: markers for assessing bins (marker set or HMM file)
-* bin_folder: folder containing bins (fasta format)
+* bin_folder: folder containing bins (FASTA format)
 * out_folder: folder to write output files
 
 _Optional parameters_:
@@ -121,7 +121,7 @@ _Required parameters_:
 _Optional parameters_:
 * -o, --out_format: specifies desired output (1-9)
 1. summary of bin completeness, contamination, and strain heterogeneity
-    * Bin Id: bin identifier derived from input fasta file
+    * Bin Id: bin identifier derived from input FASTA file
     * Marker lineage: indicates lineage used for inferring marker set (a precise indication of where a bin was placed in CheckM's reference tree can be obtained with the _tree_qa_ command)
     * No. genomes: number of reference genomes used to infer marker set
     * No. markers: number of inferred marker genes
@@ -141,7 +141,7 @@ _Optional parameters_:
 6. list of marker genes present multiple times in a bin
 7. list of marker genes present multiple times on the same scaffold
     * _Useful for identifying true gene duplication events, gene calling errors, or assembly errors. See note below._
-8. list indicating position of each marker genes within a bin
+8. list indicating the position of each marker genes within a bin
 9. FASTA file of marker genes identified in each bin
 * --exclude_markers: file specifying markers to exclude from marker sets. Each marker to exclude should be listed on a separate line of the file.
 * --individual_markers: treat marker as independent (i.e., ignore co-located set structure)

@@ -143,7 +143,7 @@ _Optional parameters_:
     * _Useful for identifying true gene duplication events, gene calling errors, or assembly errors. See note below._
 8. list indicating position of each marker genes within a bin
 9. FASTA file of marker genes identified in each bin
-* --exclude_markers: file specifying markers to exclude from marker sets
+* --exclude_markers: file specifying markers to exclude from marker sets. Each marker to exclude should be listed on a separate line of the file.
 * --individual_markers: treat marker as independent (i.e., ignore co-located set structure)
 * --skip_orf_correction: skip identification of ORF calling errors affecting marker genes
 * --aai_strain: amino acid identity (AAI) threshold used to identify strain heterogeneity

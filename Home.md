@@ -13,7 +13,7 @@
 
 # Installation
 
-The latest release of CheckM is v1.1.2 (December 22, 2019). CheckM >=1.1.0 requires Python 3.
+The latest release of CheckM is v1.1.3 (July 9, 2020). CheckM >=1.1.0 requires Python 3.
 
 * [System Requirements](https://github.com/Ecogenomics/CheckM/wiki/Installation#system-requirements) - What sort of computer is required to run CheckM?
 * [Installation](https://github.com/Ecogenomics/CheckM/wiki/Installation#how-to-install-checkm) - How can I install CheckM?

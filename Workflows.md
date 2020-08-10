@@ -48,3 +48,5 @@ CheckM supports using custom marker genes for assessing genome completeness and 
 ```
 
 This HMM file is passed to the `analyze` command in order to identify marker genes and estimate the completeness and contamination of each genome bin. Finally, the `qa` command can be used to produce different tables summarizing the quality of each genome bin. 
+
+# Using CPR Marker Set

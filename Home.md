@@ -32,6 +32,7 @@ The latest release of CheckM is v1.1.3 (July 9, 2020). CheckM >=1.1.0 requires P
 * [Lineage-specific Workflow](https://github.com/Ecogenomics/CheckM/wiki/Workflows#lineage-specific-workflow) - quality estimates with lineage-specific markers
 * [Taxonomic-specific Workflow](https://github.com/Ecogenomics/CheckM/wiki/Workflows#taxonomic-specific-workflow) - quality estimates with taxonomic-specific markers
 * [Using Custom Marker Genes](https://github.com/Ecogenomics/CheckM/wiki/Workflows#using-custom-marker-genes) - genome quality estimates with custom markers
+* [Using CPR (Patescibacteria) Marker Set](https://github.com/Ecogenomics/CheckM/wiki/Workflows#using-cpr-marker-set) - genome quality estimates with a CPR/Patescibacteria specific marker set
 
 # Genome Quality Commands
 * [tree](https://github.com/Ecogenomics/CheckM/wiki/Genome-Quality-Commands#tree) - place bins in the reference genome tree

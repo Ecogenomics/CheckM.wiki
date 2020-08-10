@@ -50,3 +50,13 @@ CheckM supports using custom marker genes for assessing genome completeness and 
 This HMM file is passed to the `analyze` command in order to identify marker genes and estimate the completeness and contamination of each genome bin. Finally, the `qa` command can be used to produce different tables summarizing the quality of each genome bin. 
 
 # Using CPR Marker Set
+
+CheckM tends to underestimate the completeness of CPR (Patescibacteria) genomes as they are often missing many of the "universal" set of 104 bacterial marker genes used by CheckM. The 43 marker genes proposed by [Brown et al., 2015](https://www.nature.com/articles/nature14486) likely provide improved estimates of the quality of CPR genomes. This marker set has been provided by Adarsh Singh and [Nate Cira](https://www2.rowland.harvard.edu/people/nate-cira) for use in CheckM and is available in the `custom_marker_sets` directory. It can be applied to CPR genomes as follows:
+```
+> checkm analyze cpr_43_markers.hmm <bin folder> <output folder>
+> checkm qa cpr_43_markers.hmm <output folder>
+```
+
+As an example, this marker set was applied to two CPR genomes:
+* [Candidatus Roizmanbacteria bacterium GCA_001790095.1](https://www.ncbi.nlm.nih.gov/assembly/GCA_001790095.1/) which has an estimated completeness of 95.4% with the CPR marker genes and 72.1% when using the 104 bacterial marker genes
+* [Candidatus Paceibacter normanii GCA_000398025.1](https://www.ncbi.nlm.nih.gov/assembly/GCF_000398025.1/) which has an estimated completeness of 69.8% with the CPR marker set genes and 58.6% when using the 104 bacterial marker genes

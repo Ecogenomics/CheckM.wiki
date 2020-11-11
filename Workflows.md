@@ -60,3 +60,5 @@ CheckM tends to underestimate the completeness of CPR (Patescibacteria) genomes 
 As an example, this marker set was applied to two CPR genomes:
 * [Candidatus Roizmanbacteria bacterium GCA_001790095.1](https://www.ncbi.nlm.nih.gov/assembly/GCA_001790095.1/) which has an estimated completeness of 95.4% with the CPR marker genes and 72.1% when using the 104 bacterial marker genes
 * [Candidatus Paceibacter normanii GCA_000398025.1](https://www.ncbi.nlm.nih.gov/assembly/GCF_000398025.1/) which has an estimated completeness of 69.8% with the CPR marker set genes and 58.6% when using the 104 bacterial marker genes
+
+When using custom marker sets note the output for marker lineage is N/A, # genomes will be -1 (indicating it is unknown how many genomes were used to create the custom marker set), and # marker sets will be 1.

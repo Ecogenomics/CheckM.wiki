@@ -19,6 +19,8 @@ _Optional parameters_:
 * --pplacer_threads: number of threads used by pplacer (memory usage increases linearly with additional threads)
 * -q, --quiet: suppress console output
 
+_Note_: The following heuristic is used to establish the translation table used by Prodigal: use table 11 unless the coding density using table 4 is 5% higher than when using table 11 and the coding density under table 4 is >70%. Distinguishing between tables 4 and 25 is challenging so CheckM does not attempt to distinguish between these two tables. If you know the correct translation table for your genomes, it is recommended that you call genes outside of CheckM and provide CheckM with the protein sequences (see `--genes`).
+
 # tree_qa
 Assess phylogenetic markers found in each bin.
 

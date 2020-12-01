@@ -27,8 +27,6 @@ CheckM relies on a number of precalculated data files which can be downloaded fr
 
 `> checkm data setRoot <checkm_data_dir>` 
 
-If you use Bioconda, you may find these [instructions](https://hackmd.io/cMQgeGF6TOuuLJvCjQyo0Q) useful.
-
 CheckM is now ready to run. For a list of CheckM commands type:
 
 `> checkm`
@@ -49,6 +47,10 @@ You can upgrade CheckM through [pip](https://pypi.python.org/pypi):
 `> pip3 install checkm-genome --upgrade --no-deps`<br>
 
 The CheckM reference database is not expected to change until CheckM v2.
+
+## Installation via Conda
+
+A Conda package for CheckM is available [here](https://anaconda.org/bioconda/checkm-genome) which has been generously put together and maintained by community members (if this is you please let me know so I can acknowledge you here!).
 
 ## Unit tests
 

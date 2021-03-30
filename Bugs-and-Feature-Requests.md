@@ -1,6 +1,8 @@
 ## Processing Large Numbers of Genomes
 
-If you plan to process a large number of genomes, you may wish to break these into smaller batches. On a 64GB machine running a 1000 genomes at a time with 40 threads works well. Exceeding the available memory of your machine will cause CheckM to use swap space (as per any program) which will substantially increase the time to process genomes.
+If you plan to process a large number of genomes, you may wish to break these into smaller batches. On a 64GB machine running a 1,000 genomes at a time with 40 threads works well. Exceeding the available memory of your machine will cause CheckM to use swap space (as per any program) which will substantially increase the time to process genomes.
+
+It has also been reported that processing large numbers of genomes at once can cause a Python recursion error. As such, splitting large runs into batches of 1,000 genomes is recommended.
 
 ## Report Bug
 

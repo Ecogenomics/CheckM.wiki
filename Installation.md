@@ -24,7 +24,7 @@ CheckM >=1.1.0 is a Python 3.x program and can be install through [pip](https://
 `> pip3 install pysam`<br>
 `> pip3 install checkm-genome`
 
-This will install CheckM and all other required Python libraries.
+This will install CheckM and all other required Python libraries. The bioinformatic tool dependencies need to be install separately and placed on your system path.
 
 ### Installation through Conda
 
@@ -37,24 +37,20 @@ conda install hmmer prodigal pplacer
 pip3 install checkm-genome
 ```
 
-### Pointing CheckM to required reference data
+A full Conda package for CheckM is also available [here](https://anaconda.org/bioconda/checkm-genome) which has been generously put together and maintained by community members (if this is you please let me know so I can acknowledge you here!)
+
+### Required reference data
 
 CheckM relies on a number of precalculated data files which can be downloaded from https://data.ace.uq.edu.au/public/CheckM_databases/. Decompress the file to an appropriate folder and run the following to inform CheckM of where the files have been placed:
 
 `> checkm data setRoot <checkm_data_dir>` 
 
+
+## Running CheckM
+
 CheckM is now ready to run. For a list of CheckM commands type:
 
 `> checkm`
-
-If desired, you can also download the [latest release of CheckM](https://github.com/Ecogenomics/CheckM/releases) and install it manually. CheckM makes use of the following Python libraries:
-
-* python >= 3.6
-* numpy >= 1.13.1
-* scipy >= 0.19.1
-* matplotlib >= 2.1.0
-* pysam >= 0.12.0.1
-* dendropy >= 4.4.0
 
 ## How to upgrade CheckM
 
@@ -63,10 +59,6 @@ You can upgrade CheckM through [pip](https://pypi.python.org/pypi):
 `> pip3 install checkm-genome --upgrade --no-deps`<br>
 
 The CheckM reference database is not expected to change until CheckM v2.
-
-## Installation via Conda
-
-A Conda package for CheckM is available [here](https://anaconda.org/bioconda/checkm-genome) which has been generously put together and maintained by community members (if this is you please let me know so I can acknowledge you here!).
 
 ## Unit tests
 

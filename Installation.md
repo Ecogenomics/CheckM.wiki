@@ -6,6 +6,7 @@ If you plan to process a large number of genomes, you may wish to break these in
  
 ## How to install CheckM
 
+### Bioinformatic tool dependencies
 CheckM requires the following programs to be [added to your system path](http://unix.stackexchange.com/questions/26047/how-to-correctly-add-a-path-to-path):
 * [HMMER](http://hmmer.org/) (>=3.1b1)
 * [prodigal](https://github.com/hyattpd/Prodigal) (2.60 or >=2.6.1)
@@ -14,7 +15,9 @@ CheckM requires the following programs to be [added to your system path](http://
   * guppy, which is part of the pplacer package, must also be on your system path
   * pplacer binaries can be found on the [pplacer GitHub](https://github.com/matsen/pplacer/releases/tag/v1.1.alpha17) page
 
-CheckM >=1.1.0 is a Python 3.x program and we recommend installing it through [pip](https://pypi.python.org/pypi):
+### Installation through pip
+
+CheckM >=1.1.0 is a Python 3.x program and can be install through [pip](https://pypi.python.org/pypi):
 
 `> pip3 install numpy`<br>
 `> pip3 install matplotlib`<br>
@@ -22,6 +25,19 @@ CheckM >=1.1.0 is a Python 3.x program and we recommend installing it through [p
 `> pip3 install checkm-genome`
 
 This will install CheckM and all other required Python libraries.
+
+### Installation through Conda
+
+A CheckM Conda environment can also be setup as follows:
+```
+conda create -n checkm python=3.9
+conda activate checkm
+conda install numpy matplotlib pysam
+conda install hmmer prodigal pplacer
+pip3 install checkm-genome
+```
+
+### Pointing CheckM to required reference data
 
 CheckM relies on a number of precalculated data files which can be downloaded from https://data.ace.uq.edu.au/public/CheckM_databases/. Decompress the file to an appropriate folder and run the following to inform CheckM of where the files have been placed:
 

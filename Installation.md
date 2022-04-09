@@ -41,9 +41,15 @@ A full Conda package for CheckM is also available [here](https://anaconda.org/bi
 
 ### Required reference data
 
-CheckM relies on a number of precalculated data files which can be downloaded from https://data.ace.uq.edu.au/public/CheckM_databases/. Decompress the file to an appropriate folder and run the following to inform CheckM of where the files have been placed:
+CheckM relies on a number of precalculated data files which can be downloaded from https://data.ace.uq.edu.au/public/CheckM_databases/ and must be decompress into a directory. The path to this data can be set using the CHECKM_DATA_PATH environmental variable, e.g.:
+
+`> export CHECKM_DATA_PATH=/path/to/my_checkm_data`
+
+Alternatively, the following command can be run to inform CheckM of where the files have been placed:
 
 `> checkm data setRoot <checkm_data_dir>` 
+
+_Note_: CheckM defaults to the environmental variable CHECKM_DATA_PATH if it is set.
 
 
 ## Running CheckM

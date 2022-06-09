@@ -113,7 +113,7 @@ _Outputs_:
 Assess bins for contamination and completeness.
 
 ```
-> checkm qa <marker file> <output folder>
+> checkm qa <marker file> <analyze_folder>
 ```
 
 _Required parameters_:

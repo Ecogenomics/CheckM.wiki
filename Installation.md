@@ -42,7 +42,7 @@ A full Conda package for CheckM is also available [here](https://anaconda.org/bi
 ### Required reference data
 
 CheckM relies on a number of precalculated data files which can be downloaded from either:
-- https://data.ace.uq.edu.au/public/CheckM_databases/ 
+- https://data.ace.uq.edu.au/public/CheckM_databases
 - https://zenodo.org/record/7401545#.Y44ymHbMJD8
 
 The reference data must be decompress into a directory and the path to this data set using the CHECKM_DATA_PATH environmental variable, e.g.:

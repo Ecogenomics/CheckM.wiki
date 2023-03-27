@@ -32,8 +32,8 @@ A CheckM Conda environment can also be setup as follows:
 ```
 conda create -n checkm python=3.9
 conda activate checkm
-conda install numpy matplotlib pysam
-conda install hmmer prodigal pplacer
+conda install -c bioconda numpy matplotlib pysam
+conda install -c bioconda hmmer prodigal pplacer
 pip3 install checkm-genome
 ```
 

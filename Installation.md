@@ -29,7 +29,7 @@ If your `pip` is complaining about breaking system packages, try making a "venv"
 
 ```bash
 python3 -m venv .venv      # or: uv venv, if you prefer https://pypi.org/project/uv/
-source .venv/bin/activate
+source .venv/bin/activate  # or: whatever the venv command tells you to run!
 pip3 install checkm-genome # or: uv pip install checkm-genome
 ```
 

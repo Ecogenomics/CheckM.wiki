@@ -19,8 +19,8 @@ CheckM requires the following programs to be [added to your system path](http://
 
 CheckM >=1.1.0 is a Python 3.x program and can be install through [pip](https://pypi.python.org/pypi):
 
-```bash
-pip3 install checkm-genome
+```console
+$ pip3 install checkm-genome
 ```
 
 This will install CheckM and all other required Python libraries. The bioinformatic tool dependencies need to be install separately and placed on your system path.
@@ -54,11 +54,15 @@ CheckM relies on a number of precalculated data files which can be downloaded fr
 
 The reference data must be decompress into a directory and the path to this data set using the CHECKM_DATA_PATH environmental variable, e.g.:
 
-`> export CHECKM_DATA_PATH=/path/to/my_checkm_data`
+```console
+$ export CHECKM_DATA_PATH=/path/to/my_checkm_data
+```
 
 Alternatively, the following command can be run to inform CheckM of where the files have been placed:
 
-`> checkm data setRoot <checkm_data_dir>` 
+```console
+$ checkm data setRoot <checkm_data_dir>
+```
 
 _Note_: CheckM defaults to the environmental variable CHECKM_DATA_PATH if it is set.
 
@@ -67,13 +71,17 @@ _Note_: CheckM defaults to the environmental variable CHECKM_DATA_PATH if it is 
 
 CheckM is now ready to run. For a list of CheckM commands type:
 
-`> checkm`
+```console
+$ checkm
+```
 
 ## How to upgrade CheckM
 
 You can upgrade CheckM through [pip](https://pypi.python.org/pypi):
 
-`> pip3 install checkm-genome --upgrade --no-deps`<br>
+```console
+$ pip3 install checkm-genome --upgrade --no-deps
+```
 
 The CheckM reference database is not expected to change until CheckM v2.
 
@@ -81,7 +89,9 @@ The CheckM reference database is not expected to change until CheckM v2.
 
 If you wish to test your installation, you can run CheckM's unit tests. This isn't necessary and is primarily meant for development purposes. However, some system administrators may find this useful. A general test of CheckM which will verify all 3rd party dependencies can be run using:
 
-`> checkm test ~/checkm_test_results`
+```console
+$ checkm test ~/checkm_test_results
+```
 
 This runs the E.coli K12-W3310 genome through the standard CheckM pipeline and verifies the resulting output files. The output directory can be removed once the test has run.
 

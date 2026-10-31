@@ -1,7 +1,7 @@
 # tree
 Place bins in the reference genome tree.
 
-```
+```console
 > checkm tree <bin folder> <output folder>
 ```
 
@@ -24,7 +24,7 @@ _Note_: The following heuristic is used to establish the translation table used 
 # tree_qa
 Assess phylogenetic markers found in each bin.
 
-```
+```console
 > checkm tree_qa <tree folder>
 ```
 
@@ -45,7 +45,7 @@ _Optional parameters_:
 # lineage_set
 Infer lineage-specific marker sets for each bin.
 
-```
+```console
 > checkm lineage_set <tree folder> <marker file>
 ```
 
@@ -63,7 +63,7 @@ _Optional parameters_:
 # taxon_list
 List available taxonomic-specific marker sets.
 
-```
+```console
 > checkm taxon_list 
 ```
 
@@ -73,7 +73,7 @@ _Optional parameters_:
 # taxon_set
 Generate taxonomic-specific marker set.
 
-```
+```console
 > checkm taxon_set <rank> <taxon> <marker file>
 ```
 
@@ -88,7 +88,7 @@ _Optional parameters_:
 # analyze
 Identify marker genes in bins.
 
-```
+```console
 > checkm analyze <marker file> <bin folder> <output folder>
 ```
 
@@ -112,7 +112,7 @@ _Outputs_:
 # qa
 Assess bins for contamination and completeness.
 
-```
+```console
 > checkm qa <marker file> <analyze_folder>
 ```
 

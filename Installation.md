@@ -23,8 +23,7 @@ CheckM >=1.1.0 is a Python 3.x program and can be install through [pip](https://
 $ pip3 install checkm-genome
 ```
 
-This will install CheckM and all other required Python libraries. The bioinformatic tool dependencies need to be install separately and placed on your system path.
-
+This will install CheckM and all other required Python libraries.
 If your `pip` is complaining about breaking system packages, try making a "venv":
 
 ```bash
@@ -32,6 +31,10 @@ python3 -m venv .venv      # or: uv venv, if you prefer https://pypi.org/project
 source .venv/bin/activate  # or: whatever the venv command tells you to run!
 pip3 install checkm-genome # or: uv pip install checkm-genome
 ```
+
+The bioinformatic tool dependencies need to be installed separately and placed on your system path. If you are not too concerned with not having the latest version, your package manager may have it:
+* Debian, Ubuntu, etc.: `apt install hmmer prodigal pplacer`
+* Fedora: `dnf install hmmer` -- the other two you need to get yourself (or from bioconda)
 
 ### Installation through Conda
 

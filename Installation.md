@@ -19,12 +19,19 @@ CheckM requires the following programs to be [added to your system path](http://
 
 CheckM >=1.1.0 is a Python 3.x program and can be install through [pip](https://pypi.python.org/pypi):
 
-`> pip3 install numpy`<br>
-`> pip3 install matplotlib`<br>
-`> pip3 install pysam`<br>
-`> pip3 install checkm-genome`
+```bash
+pip3 install checkm-genome
+```
 
 This will install CheckM and all other required Python libraries. The bioinformatic tool dependencies need to be install separately and placed on your system path.
+
+If your `pip` is complaining about breaking system packages, try making a "venv":
+
+```bash
+python3 -m venv .venv      # or: uv venv, if you prefer https://pypi.org/project/uv/
+source .venv/bin/activate
+pip3 install checkm-genome # or: uv pip install checkm-genome
+```
 
 ### Installation through Conda
 

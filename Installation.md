@@ -67,7 +67,18 @@ Alternatively, the following command can be run to inform CheckM of where the fi
 $ checkm data setRoot <checkm_data_dir>
 ```
 
-_Note_: CheckM defaults to the environmental variable CHECKM_DATA_PATH if it is set.
+_Note_: CheckM tries in the order of:
+* The environmental variable CHECKM_DATA_PATH if it is set.
+* Whatever `setRoot` tells it to use
+* `~/.checkm` (after printing a message about it)
+
+To download and unpack, try:
+```bash
+mkdir -p ~/.checkm && # or wherever you want to put it
+cd ~/.checkm &&
+wget https://data.ace.uq.edu.au/public/CheckM_databases/checkm_data_2015_01_16.tar.gz &&
+tar -xf checkm*.tar.gz
+```
 
 
 ## Running CheckM
